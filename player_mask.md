@@ -39,9 +39,11 @@
 
 Changes to this value only seem to hold out if the designated mask is already mapped to one of the three C buttons.  (After all, it's not possible to put on or take off a mask without using a C button, and it's not possible to vacate or replace the mapping of a C button to which the currently worn mask is already assigned.)  Choosing one of the values in the table above without also making sure that the saved data remembers that same mask value being set to one of the three C buttons will cause the game to load with the mask briefly equipped right before it is automatically removed from Link's face.
 
-Most of the possible values not listed in the table above have not been tested, but so far anything that isn't in the table just seems to hang up the game (assertions in z_player_lib.c).  Because stable results are only observable if the requested mask assignment was already available through one of the C buttons, testing values beyond 0x18 is difficult.  (The above table of values is closely related but not the same exactly as the enumerations for all sub-screen inventory items, including masks, which are more commonly used when changing the mappings of things like the C buttons and the B button icon.)
+Most of the possible values not listed in the table above have not been tested, but so far anything that isn't in the table just seems to hang up the game (assertions in z_player_lib.c).  Because stable results are only observable if the requested mask assignment was already available through one of the C buttons, properly testing values beyond 0x18 is difficult.
 
-## Relevant bits
+Note that using this feature to equip one of the five transformation masks (Deku, Goron, Zora, Giant or Fierce Deity) does not actually engage the transformation or cause the game to start up with Link transformed to that form.  Rather, Link is seen simply wearing the mask plain on his face as though it were a regular mask.
+
+## Relevant Bits
 file[0x0004]7..0
 
 ## Derived Cheat Codes
