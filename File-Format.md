@@ -43,4 +43,4 @@ There is no direct way to prove whether the save file is "meant" to be loaded on
 Basically, all 16 of these sections have the exact same type of data (except for the 128-byte global settings which are easily administered through the game and not implemented in the edit utility).  Unless it's reserved (unused space meant for the possibility of future extensions), the 8192-byte section in question has the exact same rules and formatting of which byte does what (even for owl-saved data).
 
 ### Data Structure in each 4096-Byte Section ###
-yarly.  to-do
+* `0x0004`:  currently worn mask (-m, [[player_mask]])
