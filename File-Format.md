@@ -48,11 +48,32 @@ Basically, all 16 of these sections have the exact same type of data (except for
 * `0x0005:0x0005` 7..0:  [[opening_flag]]
 * `0x0006:0x0006`:  unknown
 * `0x0007:0x0007` 7..0:  [[link_age]]
+* `0x0014:0x0017` 31..0:  [[change_zelda_time]]
+* `0x0018:0x001B` 31..0:  [[totalday]]
+* `0x001C:0x001F` 31..0:  [[eventday]]
+* `0x0020:0x0020` 7..0:  [[player_character]]
+* `0x0021:0x0021` 7..0:  [[spring_flag]]
+* `0x0022:0x0022` 7..0:  [[bell_flag]]
+* `0x0023:0x0023`:  unknown
 * `0x0024:0x0029` 47..0:  [[newf]]
 * `0x002A:0x002B` 15..0:  [[savect]]
 * `0x002C:0x0033` 63..0:  [[player_name]]
 * `0x0034:0x0035` 15..0:  [[max_life]]
 * `0x0036:0x0037` 15..0:  [[now_life]]
+* `0x0038:0x0038` 7..0:  [[magic_max]]
+* `0x0039:0x0039` 7..0:  [[magic_now]]
+* `0x003A:0x003B` 15..0:  [[lupy_count]]
+* `0x003C:0x003D` 15..0:  [[long_sword_hp]]
+* `0x003E:0x003F` 15..0:  [[navi_timer]]
+* `0x0040:0x0040` 7..0:  [[magic_mode]]
+* `0x0041:0x0041` 7..0:  [[magic_ability]]
+* `0x0042:0x0042` 7..0:  [[life_ability]]
+* `0x0043:0x0043` 7..0:  [[ocarina_round]]
+* `0x0044:0x0044` 7..0:  [[first_memory]]
+* `0x0046:0x0047` 15..0:  [[memory_warp_point]]
+* `0x0048:0x0048` 15..0:  [[last_warp_point]]
+* `0x0049:0x0049`:  unknown
+* `0x004A:0x004B`:  [[scene_data_ID]]
 * `0x004C:0x005B` 127..0:  [[register_item]]
 * `0x005C:0x006B` 127..0:  [[register_item_pt]]
 * `0x0070:0x0087`:  [[item_register]] (inventory table, items)
@@ -76,3 +97,4 @@ Basically, all 16 of these sections have the exact same type of data (except for
 * `0x1006:0x1007`:  [[horse_z]]
 * `0x1008:0x1009`:  [[horse_a]]
 * `0x100A:0x100B`:  [[check_sum]]
+* `0x138E:0x138F`:  [[check_sum]] (old storage in Japanese releases)
