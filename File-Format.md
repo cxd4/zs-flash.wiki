@@ -43,4 +43,36 @@ There is no direct way to prove whether the save file is "meant" to be loaded on
 Basically, all 16 of these sections have the exact same type of data (except for the 128-byte global settings which are easily administered through the game and not implemented in the edit utility).  Unless it's reserved (unused space meant for the possibility of future extensions), the 8192-byte section in question has the exact same rules and formatting of which byte does what (even for owl-saved data).
 
 ### Data Structure in each 4096-Byte Section ###
-* `0x0004`:  currently worn mask (-m, [[player_mask]])
+* `0x0000:0x0003` 31..0:  [[scene_no]]
+* `0x0004:0x0004` 7..0:  currently worn mask (-m, [[player_mask]])
+* `0x0005:0x0005` 7..0:  [[opening_flag]]
+* `0x0006:0x0006`:  unknown
+* `0x0007:0x0007` 7..0:  [[link_age]]
+* `0x0024:0x0029` 47..0:  [[newf]]
+* `0x002A:0x002B` 15..0:  [[savect]]
+* `0x002C:0x0033` 63..0:  [[player_name]]
+* `0x0034:0x0035` 15..0:  [[max_life]]
+* `0x0036:0x0037` 15..0:  [[now_life]]
+* `0x004C:0x005B` 127..0:  [[register_item]]
+* `0x005C:0x006B` 127..0:  [[register_item_pt]]
+* `0x0070:0x0087`:  [[item_register]] (inventory table, items)
+* `0x0087:0x009F`:  [[item_register]] (inventory_table, masks)
+* `0x00A0:0x00B7`:  [[item_count]]
+* `0x00B8:0x00BB`:  [[non_equip_register]]
+* `0x00BC:0x00BF`:  [[collect_register]]
+* `0x00C0:0x00C9`:  [[key_compass_map]]
+* `0x00CA:0x00D3`:  [[key_register]]
+* `0x00D4:0x00DD`:  [[orange_fairy]]
+* `0x00DE:0x00F5`:  [[degnuts_memory_name]]
+* `0x0EF8:0x0F5B`:  [[week_event_reg]]
+* `0x0F5C:0x0F5F`:  [[area_arrival]]
+* `0x0F60:0x0F63`:  [[cloud_clear]]
+* `0x0FEC:0x0FF4`:  [[numbers_table]]
+* `0x0FF5:0x0FFA`:  [[kinsta_color_table]]
+* `0x0FFB:0x0FFF`:  [[bombers_aikotoba_table]]
+* `0x1000:0x1001`:  [[spot_no]]
+* `0x1002:0x1003`:  [[horse_x]]
+* `0x1004:0x1005`:  [[horse_y]]
+* `0x1006:0x1007`:  [[horse_z]]
+* `0x1008:0x1009`:  [[horse_a]]
+* `0x100A:0x100B`:  [[check_sum]]
