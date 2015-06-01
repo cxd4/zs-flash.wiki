@@ -1,6 +1,6 @@
 The data chip used to store game data for _The Legend of Zelda:  Majora's Mask_ is Nintendo 64 flash memory--128 * 1024 bytes of save data.  The full data for a single "section" is 8192 bytes, although less than 4096 bytes have any known use to them.  (128 * 1024)/8192 gives 16 of these sections, but some of the sections are organized a little differently by the old Japanese releases of the game.
 
-After the game's publication by Nintendo of Japan, the introduction of saving without the Ocarina of time--by means of checking active owl statues--has constituted a reallocation of which sections are which.  First, those differences will be outlined here.
+After the game's publication by Nintendo of Japan, the introduction of saving without the Ocarina of Time--by means of checking active owl statues--has constituted a reallocation of which sections are which.  First, those differences will be outlined here.
 
 ### Sectional Allocation (Japanese releases)
 1.  `0x000000:0x001FFF` -- File 1
@@ -98,3 +98,4 @@ Basically, all 16 of these sections have the exact same type of data (except for
 * `0x1008:0x1009` 15..0:  [[horse_a]]
 * `0x100A:0x100B` 15..0:  [[check_sum]]
 * `0x138E:0x138F` 15..0:  [[check_sum]] (old storage in Japanese releases)
+* `0x1390:0x1FFF`:  reserved (no known breakpoints on read or write)
