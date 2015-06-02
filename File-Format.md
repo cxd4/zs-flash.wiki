@@ -43,59 +43,63 @@ There is no direct way to prove whether the save file is "meant" to be loaded on
 Basically, all 16 of these sections have the exact same type of data (except for the 128-byte global settings which are easily administered through the game and not implemented in the edit utility).  Unless it's reserved (unused space meant for the possibility of future extensions), the 8192-byte section in question has the exact same rules and formatting of which byte does what (even for owl-saved data).
 
 ### Data Structure in each 4096-Byte Section ###
-* `0x0000:0x0003` 31..0:  [[scene_no]]
-* `0x0004:0x0004` 7..0:  currently worn mask (-m, [[player_mask]])
-* `0x0005:0x0005` 7..0:  [[opening_flag]]
-* `0x0006:0x0006`:  unknown
-* `0x0007:0x0007` 7..0:  [[link_age]]
-* `0x0014:0x0017` 31..0:  [[change_zelda_time]]
-* `0x0018:0x001B` 31..0:  [[totalday]]
-* `0x001C:0x001F` 31..0:  [[eventday]]
-* `0x0020:0x0020` 7..0:  [[player_character]]
-* `0x0021:0x0021` 7..0:  [[spring_flag]]
-* `0x0022:0x0022` 7..0:  [[bell_flag]]
-* `0x0023:0x0023`:  unknown
-* `0x0024:0x0029` 47..0:  [[newf]]
-* `0x002A:0x002B` 15..0:  [[savect]]
-* `0x002C:0x0033` 63..0:  [[player_name]]
-* `0x0034:0x0035` 15..0:  [[max_life]]
-* `0x0036:0x0037` 15..0:  [[now_life]]
-* `0x0038:0x0038` 7..0:  [[magic_max]]
-* `0x0039:0x0039` 7..0:  [[magic_now]]
-* `0x003A:0x003B` 15..0:  [[lupy_count]]
-* `0x003C:0x003D` 15..0:  [[long_sword_hp]]
-* `0x003E:0x003F` 15..0:  [[navi_timer]]
-* `0x0040:0x0040` 7..0:  [[magic_mode]]
-* `0x0041:0x0041` 7..0:  [[magic_ability]]
-* `0x0042:0x0042` 7..0:  [[life_ability]]
-* `0x0043:0x0043` 7..0:  [[ocarina_round]]
-* `0x0044:0x0044` 7..0:  [[first_memory]]
-* `0x0046:0x0047` 15..0:  [[memory_warp_point]]
-* `0x0048:0x0048` 15..0:  [[last_warp_point]]
-* `0x0049:0x0049`:  unknown
-* `0x004A:0x004B` 15..0:  [[scene_data_ID]]
-* `0x004C:0x005B` 127..0:  [[register_item]]
-* `0x005C:0x006B` 127..0:  [[register_item_pt]]
-* `0x0070:0x0087`:  [[item_register]] (inventory table, items)
-* `0x0087:0x009F`:  [[item_register]] (inventory_table, masks)
-* `0x00A0:0x00B7`:  [[item_count]]
-* `0x00B8:0x00BB` 31..0:  [[non_equip_register]]
-* `0x00BC:0x00BF` 31..0:  [[collect_register]]
-* `0x00C0:0x00C9`:  [[key_compass_map]]
-* `0x00CA:0x00D3`:  [[key_register]]
-* `0x00D4:0x00DD`:  [[orange_fairy]]
-* `0x00DE:0x00F5`:  [[degnuts_memory_name]]
-* `0x0EF8:0x0F5B`:  [[week_event_reg]]
-* `0x0F5C:0x0F5F` 31..0:  [[area_arrival]]
-* `0x0F60:0x0F63` 31..0:  [[cloud_clear]]
-* `0x0FEC:0x0FF4`:  [[numbers_table]]
-* `0x0FF5:0x0FFA` 47..0:  [[kinsta_color_table]]
-* `0x0FFB:0x0FFF` 39..0:  [[bombers_aikotoba_table]]
-* `0x1000:0x1001` 15..0:  [[spot_no]]
-* `0x1002:0x1003` 15..0:  [[horse_x]]
-* `0x1004:0x1005` 15..0:  [[horse_y]]
-* `0x1006:0x1007` 15..0:  [[horse_z]]
-* `0x1008:0x1009` 15..0:  [[horse_a]]
-* `0x100A:0x100B` 15..0:  [[check_sum]]
-* `0x138E:0x138F` 15..0:  [[check_sum]] (old storage in Japanese releases)
-* `0x1390:0x1FFF`:  reserved (no known breakpoints on read or write)
+
+| from |  to  |   bits   |   game state reference   | flag |    Significance
+| ---- | ---- | --------:| ------------------------ | ---- | --------------------
+| 0000 | 0003 |  31..0   |[[scene_no]]              |      |
+| 0004 | 0004 |   7..0   |[[player_mask]]           | -m   | currently worn mask
+| 0005 | 0005 |   7..0   |[[opening_flag]]
+| 0006 | 0006
+| 0007 | 0007 |   7..0   |[[link_age]]
+| 0014 | 0017 |  31..0   |[[change_zelda_time]]
+| 0018 | 001B |  31..0   |[[totalday]]
+| 001C | 001F |  31..0   |[[eventday]]
+| 0020 | 0020 |   7..0   |[[player_character]]
+| 0021 | 0021 |   7..0   |[[spring_flag]]
+| 0022 | 0022 |   7..0   |[[bell_flag]]
+| 0023 | 0023
+| 0024 | 0029 |  47..0   |[[newf]]
+| 002A | 002B |  15..0   |[[savect]]
+| 002C | 0033 |  63..0   |[[player_name]]
+| 0034 | 0035 |  15..0   |[[max_life]]
+| 0036 | 0037 |  15..0   |[[now_life]]
+| 0038 | 0038 |   7..0   |[[magic_max]]
+| 0039 | 0039 |   7..0   |[[magic_now]]
+| 003A | 003B |  15..0   |[[lupy_count]]
+| 003C | 003D |  15..0   |[[long_sword_hp]]
+| 003E | 003F |  15..0   |[[navi_timer]]
+| 0040 | 0040 |   7..0   |[[magic_mode]]
+| 0041 | 0041 |   7..0   |[[magic_ability]]
+| 0042 | 0042 |   7..0   |[[life_ability]]
+| 0043 | 0043 |   7..0   |[[ocarina_round]]
+| 0044 | 0044 |   7..0   |[[first_memory]]
+| 0045
+|      |      |          |[[memory_warp_point]]
+|      |      |          |[[last_warp_point]]
+| 0049 | 0049
+| 004A | 004B |  15..0   |[[scene_data_ID]]
+| 004C | 005B | 127..0   |[[register_item]]
+| 005C | 006B | 127..0   |[[register_item_pt]]
+| 0070 | 0087 |          |[[item_register]] (items)
+| 0088 | 009F |          |[[item_register]] (masks)
+| 00A0 | 00B7 |          |[[item_count]]
+| 00B8 | 00BB |  31..0   |[[non_equip_register]]
+| 00BC | 00BF |  31..0   |[[collect_register]]
+| 00C0 | 00C9 |          |[[key_compass_map]]
+| 00CA | 00D3 |          |[[key_register]]
+| 00D4 | 00DD |          |[[orange_fairy]]
+| 00DE | 00F5 |          |[[degnuts_memory_name]]
+| 0EF8 | 0F5B |          |[[week_event_reg]]
+| 0F5C | 0F5F |  31..0   |[[area_arrival]]
+| 0F60 | 0F63 |  31..0   |[[cloud_clear]]
+| 0FEC | 0FF4 |          |[[numbers_table]]
+| 0FF5 | 0FFA |  47..0   |[[kinsta_color_table]]
+| 0FFB | 0FFF |  39..0   |[[bombers_aikotoba_table]]
+| 1000 | 1001 |  15..0   |[[spot_no]]
+| 1002 | 1003 |  15..0   |[[horse_x]]
+| 1004 | 1005 |  15..0   |[[horse_y]]
+| 1006 | 1007 |  15..0   |[[horse_z]]
+| 1008 | 1009 |  15..0   |[[horse_a]]
+| 100A | 100B |  15..0   |[[check_sum]]
+| 138E | 138F |  15..0   |[[check_sum]] (old storage)
+| 1390 | 1FFF |          | reserved
