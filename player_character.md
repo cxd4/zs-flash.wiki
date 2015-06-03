@@ -3,7 +3,7 @@
 
 ## Syntax
 * `zs $filepath -p` -- Prints the current value from the file data.
-* `zs $filepath -p (uint8_t)` -- Interprets the extra string parameter as a whole number (any base) and stores the resulting integer to the relevant bits, if said integer falls within the range of values representable by a zero-extended byte in MIPS (0x00 <= x <= 0xFF).
+* `zs $filepath -p (uint8_t)` -- Interprets the extra string parameter as a whole number (any base) and stores the resulting integer to the relevant bits, if said integer falls within the range of values representable by a zero-extended byte in MIPS (0 <= x <= 255).
 
 ## Tested Inputs
 ```
