@@ -3,37 +3,37 @@
 
 ## Syntax
 * `zs $filepath -m` -- Prints the current value from the file data.
-* `zs $filepath -m (uint8_t)` -- Interprets the extra string parameter as a hexadecimal (with or without the `0x` prefix) and stores the resulting integer to the relevant bits, if said integer falls within the range of values representable by a zero-extended byte in MIPS (0x00 <= x <= 0xFF).
+* `zs $filepath -m (uint8_t)` -- Interprets the extra string parameter as a whole number (any base) and stores the resulting integer to the relevant bits, if said integer falls within the range of values representable by a zero-extended byte in MIPS (0x00 <= x <= 0xFF).
 
 ## Tested Inputs
 
-| Hex |       Mask Name       |
-|  --:|:--------------------- |
-|  00 | (no mask)             |
-|  01 | Mask of Truth         |
-|  02 | Kafei's Mask          |
-|  03 | All-Night Mask        |
-|  04 | Bunny Hood            |
-|  05 | Keaton Mask           |
-|  06 | Garo's Mask           |
-|  07 | Romani Mask           |
-|  08 | Circus Leader's Mask  |
-|  09 | Postman's Hat         |
-|  0A | Couple's Mask         |
-|  0B | Great Fairy's Mask    |
-|  0C | Gibdo Mask            |
-|  0D | Don Gero's Mask       |
-|  0E | Kamaro's Mask         |
-|  0F | Captain's Hat         |
-|  10 | Stone Mask            |
-|  11 | Bremen Mask           |
-|  12 | Blast Mask            |
-|  13 | Mask of Scents        |
-|  14 | Giant's Mask          |
-|  15 | Fierce Deity's Mask   |
-|  16 | Goron Mask            |
-|  17 | Zora Mask             |
-|  18 | Deku Mask             |
+| ID |       Mask Name       |
+| --:|:--------------------- |
+|  0 | (no mask)             |
+|  1 | Mask of Truth         |
+|  2 | Kafei's Mask          |
+|  3 | All-Night Mask        |
+|  4 | Bunny Hood            |
+|  5 | Keaton Mask           |
+|  6 | Garo's Mask           |
+|  7 | Romani Mask           |
+|  8 | Circus Leader's Mask  |
+|  9 | Postman's Hat         |
+| 10 | Couple's Mask         |
+| 11 | Great Fairy's Mask    |
+| 12 | Gibdo Mask            |
+| 13 | Don Gero's Mask       |
+| 14 | Kamaro's Mask         |
+| 15 | Captain's Hat         |
+| 16 | Stone Mask            |
+| 17 | Bremen Mask           |
+| 18 | Blast Mask            |
+| 19 | Mask of Scents        |
+| 20 | Giant's Mask          |
+| 21 | Fierce Deity's Mask   |
+| 22 | Goron Mask            |
+| 23 | Zora Mask             |
+| 24 | Deku Mask             |
 
 ## Notes
 
