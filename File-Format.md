@@ -51,6 +51,10 @@ Basically, all 16 of these sections have the exact same type of data (except for
 | 0005 | 0005 |   7..0   |[[opening_flag]]
 | 0006 | 0006
 | 0007 | 0007 |   7..0   |[[link_age]]
+| 0008 | 000B |  31..0   |[[day_time]]
+| 000C | 000D |  15..0   |[[zelda_time]]
+| 000E | 000F |  15..0   | unnamed?  (JAP reserved)
+| 0010 | 0013 |  31..0   |[[asahiru_fg]]
 | 0014 | 0017 |  31..0   |[[change_zelda_time]]
 | 0018 | 001B |  31..0   |[[totalday]]
 | 001C | 001F |  31..0   |[[eventday]]
@@ -74,12 +78,13 @@ Basically, all 16 of these sections have the exact same type of data (except for
 | 0043 | 0043 |   7..0   |[[ocarina_round]]
 | 0044 | 0044 |   7..0   |[[first_memory]]
 | 0045
-|      |      |          |[[memory_warp_point]]
-|      |      |          |[[last_warp_point]]
-| 0049 | 0049
+| 0046 | 0047 |  15..0   |[[memory_warp_point]]
+| 0048 | 0048 |   7..0   |[[last_warp_point]]
+| 0049
 | 004A | 004B |  15..0   |[[scene_data_ID]]
 | 004C | 005B | 127..0   |[[register_item]]
 | 005C | 006B | 127..0   |[[register_item_pt]]
+| 006C | 006D |  15..0   |[[equip_item]]
 | 0070 | 0087 |          |[[item_register]] (items)
 | 0088 | 009F |          |[[item_register]] (masks)
 | 00A0 | 00B7 |          |[[item_count]]
@@ -89,9 +94,11 @@ Basically, all 16 of these sections have the exact same type of data (except for
 | 00CA | 00D3 |          |[[key_register]]
 | 00D4 | 00DD |          |[[orange_fairy]]
 | 00DE | 00F5 |          |[[degnuts_memory_name]]
+| 00F6 | 0EF7 |          | apparently unnamed
 | 0EF8 | 0F5B |          |[[week_event_reg]]
 | 0F5C | 0F5F |  31..0   |[[area_arrival]]
 | 0F60 | 0F63 |  31..0   |[[cloud_clear]]
+| 0F64 | 0FEB
 | 0FEC | 0FF4 |          |[[numbers_table]]
 | 0FF5 | 0FFA |  47..0   |[[kinsta_color_table]]
 | 0FFB | 0FFF |  39..0   |[[bombers_aikotoba_table]]
@@ -101,5 +108,6 @@ Basically, all 16 of these sections have the exact same type of data (except for
 | 1006 | 1007 |  15..0   |[[horse_z]]
 | 1008 | 1009 |  15..0   |[[horse_a]]
 | 100A | 100B |  15..0   |[[check_sum]]
+| 100C | 138D
 | 138E | 138F |  15..0   |[[check_sum]] (old storage)
 | 1390 | 1FFF |          | reserved
