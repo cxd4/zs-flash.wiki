@@ -3,7 +3,7 @@
 
 ## Syntax
 * `zs $filepath -Z` -- Prints the current value from the file data.
-* `zs $filepath -Z (int16_t)` -- Interprets the extra string parameter as a whole number (any base) and stores the resulting integer to the relevant bits, if said integer falls within the range of values representable by a sign-extended byte in MIPS (-32768 <= x <= +32767).
+* `zs $filepath -Z (int16_t)` -- Interprets the extra string parameter as a whole number (any base) and stores the resulting integer to the relevant bits, if said integer falls within the range of values representable by a sign-extended halfword in MIPS (-32768 <= x <= +32767).
 
 ## Example Inputs
 ```
