@@ -7,10 +7,10 @@
 
 ## Example Inputs
 ```
-zs $filepath -d 0  99 # Woodfall Temple with 99 small keys
-zs $filepath -d 1   1 # Snowhead Temple with 1 small key
-zs $filepath -d 2 100 # Great Bay Temple with 100 small keys (doesn't look pretty)
-zs $filepath -d 3  -1 # Stone Tower Temple, broken small key counter
+zs $filepath -k 0  99 # Woodfall Temple with 99 small keys
+zs $filepath -k 1   1 # Snowhead Temple with 1 small key
+zs $filepath -k 2 100 # Great Bay Temple with 100 small keys (doesn't look pretty)
+zs $filepath -k 3  -1 # Stone Tower Temple, broken small key counter
 ```
 
 ## Notes
