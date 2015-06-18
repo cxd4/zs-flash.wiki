@@ -7,15 +7,17 @@
 
 ## Example Inputs
 ```
-zs $filepath -d 0 15 # 15 stray fairies from Woodfall Temple
-zs $filepath -d 1 15 # 15 stray fairies from Snowhead Temple
-zs $filepath -d 2 15 # 15 stray fairies from Great Bay Temple
-zs $filepath -d 3  0 # no stray fairies from Stone Tower Temple
+zs $filepath -f 0 15 # 15 stray fairies from Woodfall Temple
+zs $filepath -f 1 15 # 15 stray fairies from Snowhead Temple
+zs $filepath -f 2 15 # 15 stray fairies from Great Bay Temple
+zs $filepath -f 3  0 # no stray fairies from Stone Tower Temple
 ```
 
 ## Notes
 
 There is enough buffer space in the array for 10 elements, but there are only 4 temples in the game where the number of stray fairies Link has needs to be tracked.  Probably, the remaining 6 bytes mattered more in the SRAM for _The Legend of Zelda:  Ocarina of Time_, which had more temples and dungeons.
+
+It has not yet been concluded whether these are really unsigned bytes or sign-extended bytes, but there is a clear maximum of 15 collectable stray fairies per temple in either case.
 
 ## Relevant Bits
 file[0x00D4..0x00DD]
