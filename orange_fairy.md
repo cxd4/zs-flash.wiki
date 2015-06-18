@@ -2,8 +2,8 @@
 `orange_fairy` is the game code's identifier for an array of bytes, with each byte storing integers representing how many stray fairies Link has collected in the temple corresponding to that byte element of the array.
 
 ## Syntax
-* `zs $filepath -d (unsigned int)` -- Prints the current value from the file data at the specified array element offset, if said offset is between 0 and 9 inclusive.
-* `zs $filepath -d (unsigned int) (uint8_t)` -- Interprets the extra string parameter as a whole number (any base) and stores the resulting integer to the relevant bits, if said integer falls within the range of values representable by a zero-extended byte in MIPS (0 <= x <= 255).
+* `zs $filepath -f (unsigned int)` -- Prints the current value from the file data at the specified array element offset, if said offset is between 0 and 9 inclusive.
+* `zs $filepath -f (unsigned int) (uint8_t)` -- Interprets the extra string parameter as a whole number (any base) and stores the resulting integer to the relevant bits, if said integer falls within the range of values representable by a zero-extended byte in MIPS (0 <= x <= 255).
 
 ## Example Inputs
 ```
