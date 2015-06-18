@@ -2,8 +2,8 @@
 `key_register` is the game code's identifier for an array of bytes, with each byte storing integers representing how many small keys Link has in the temple corresponding to that byte element of the array.
 
 ## Syntax
-* `zs $filepath -d (unsigned int)` -- Prints the current value from the file data at the specified array element offset, if said offset is between 0 and 9 inclusive.
-* `zs $filepath -d (unsigned int) (uint8_t)` -- Interprets the extra string parameter as a whole number (any base) and stores the resulting integer to the relevant bits, if said integer falls within the range of values representable by a sign-extended byte in MIPS (-128 <= x <= +127).
+* `zs $filepath -k (unsigned int)` -- Prints the current value from the file data at the specified array element offset, if said offset is between 0 and 9 inclusive.
+* `zs $filepath -k (unsigned int) (uint8_t)` -- Interprets the extra string parameter as a whole number (any base) and stores the resulting integer to the relevant bits, if said integer falls within the range of values representable by a sign-extended byte in MIPS (-128 <= x <= +127).
 
 ## Example Inputs
 ```
