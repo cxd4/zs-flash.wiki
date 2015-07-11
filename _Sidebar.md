@@ -1,7 +1,5 @@
-dammit work already
+aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa
 
-[[link_age]]
-
-[[player_character]]
-
-[[change_zelda_time]]
+* [[link_age]]
+* [[player_character]]
+* [[change_zelda_time]]
