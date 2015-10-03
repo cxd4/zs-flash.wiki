@@ -44,23 +44,23 @@ Basically, all 16 of these sections have the exact same type of data (except for
 
 ### Data Structure in each 4096-Byte Section ###
 
-| from |  to  |   bits   |   game state reference   | flag |    Significance
-| ---- | ---- | --------:| ------------------------ | ---- | --------------------
+| from |  to  |   bits   |   game state reference   | flag |      Significance
+| ---- | ---- | --------:| ------------------------ | ---- | ----------------------
 | 0000 | 0003 |  31..0   |[[scene_no]]              |      |
 | 0004 | 0004 |   7..0   |[[player_mask]]           | -m   | currently worn mask
 | 0005 | 0005 |   7..0   |[[opening_flag]]
 | 0006 | 0006
 | 0007 | 0007 |   7..0   |[[link_age]]
 | 0008 | 000B |  31..0   |[[day_time]]
-| 000C | 000D |  15..0   |[[zelda_time]]
+| 000C | 000D |  15..0   |[[zelda_time]]            | -z   | current time of day
 | 000E | 000F |  15..0   | unnamed?  (JAP reserved)
 | 0010 | 0013 |  31..0   |[[asahiru_fg]]
-| 0014 | 0017 |  31..0   |[[change_zelda_time]]
-| 0018 | 001B |  31..0   |[[totalday]]
+| 0014 | 0017 |  31..0   |[[change_zelda_time]]     | -Z   | vector speed of time
+| 0018 | 001B |  31..0   |[[totalday]]              | -D   | day number
 | 001C | 001F |  31..0   |[[eventday]]
-| 0020 | 0020 |   7..0   |[[player_character]]
+| 0020 | 0020 |   7..0   |[[player_character]]      | -p   | active transformation
 | 0021 | 0021 |   7..0   |[[spring_flag]]
-| 0022 | 0022 |   7..0   |[[bell_flag]]
+| 0022 | 0022 |   7..0   |[[bell_flag]]             | -F   | traveling with Tatl
 | 0023 | 0023
 | 0024 | 0029 |  47..0   |[[newf]]
 | 002A | 002B |  15..0   |[[savect]]
@@ -69,8 +69,8 @@ Basically, all 16 of these sections have the exact same type of data (except for
 | 0036 | 0037 |  15..0   |[[now_life]]
 | 0038 | 0038 |   7..0   |[[magic_max]]
 | 0039 | 0039 |   7..0   |[[magic_now]]
-| 003A | 003B |  15..0   |[[lupy_count]]
-| 003C | 003D |  15..0   |[[long_sword_hp]]
+| 003A | 003B |  15..0   |[[lupy_count]]            | -r   | Link's rupees
+| 003C | 003D |  15..0   |[[long_sword_hp]]         | -R   | Razor Sword hits left
 | 003E | 003F |  15..0   |[[navi_timer]]
 | 0040 | 0040 |   7..0   |[[magic_mode]]
 | 0041 | 0041 |   7..0   |[[magic_ability]]
@@ -89,10 +89,10 @@ Basically, all 16 of these sections have the exact same type of data (except for
 | 0088 | 009F |          |[[item_register]] (masks)
 | 00A0 | 00B7 |          |[[item_count]]
 | 00B8 | 00BB |  31..0   |[[non_equip_register]]
-| 00BC | 00BF |  31..0   |[[collect_register]]
-| 00C0 | 00C9 |          |[[key_compass_map]]
-| 00CA | 00D3 |          |[[key_register]]
-| 00D4 | 00DD |          |[[orange_fairy]]
+| 00BC | 00BF |  31..0   |[[collect_register]]      | -q   | Quest Status flags
+| 00C0 | 00C9 |          |[[key_compass_map]]       | -d   | dungeon maps, keys...
+| 00CA | 00D3 |          |[[key_register]]          | -k   | dungeon small keys
+| 00D4 | 00DD |          |[[orange_fairy]]          | -f   | dungeon stray fairies
 | 00DE | 00F5 |          |[[degnuts_memory_name]]
 | 00F6 | 0EF7 |          | apparently unnamed
 | 0EF8 | 0F5B |          |[[week_event_reg]]
