@@ -8,7 +8,7 @@
 ## Tested Inputs
 
 | ID |       Mask Name       |
-| --:|:--------------------- |
+| --:| --------------------- |
 |  0 | (no mask)             |
 |  1 | Mask of Truth         |
 |  2 | Kafei's Mask          |
@@ -56,7 +56,7 @@ file[0x0004]7..0
 |               | USA (preview) |
 | 803FFF03 00?? | USA           |
 |               | USA (GC)      |
-|               | EUR (debug)   |
 |               | EUR (1.0)     |
 |               | EUR (1.1)     |
 |               | EUR (GC)      |
+|               | EUR (debug)   |
