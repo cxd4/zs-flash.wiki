@@ -22,8 +22,8 @@ Every time you play the Song of Time to save the game and go back to the Dawn of
 Note that if you set the time rate to something less than -3, time flows backwards.  This will not have the effect one might expect:  It will not move backwards from 12 PM noon of the Second Day, to 6 AM in the morning of the previous day; it will just advance forward to the next 1st/2nd/Final day/night cycle once the hour of time has rewound far enough.
 
 ## Relevant Bits
-file[0x0014]31..0 (either zero- or sign-extended storage of the relevant 16-bit value)  
-file[0x0016]15..0
+file[0x0014:0x0017]31..0 (zero- or sign-extended storage of the relevant 16-bit value)  
+file[0x0016:0x0017]15..0
 
 ## Derived Cheat Codes
 
