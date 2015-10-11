@@ -56,7 +56,7 @@ Based on a 100% [complete game save file taken from a real N64](http://n64.icequ
 Requiring only binary input (and never hexadecimal) for the command syntax of this option was not desired by the programmer; it's just that the C function `strtoul` has no automatic way of interpreting binary numbers without forcing that as the required input and disallowing hexadecimal.
 
 ## Relevant Bits
-file[0x00BC]31..0
+file[0x00BC:0x00BF]31..0
 
 ## Derived Cheat Codes
 
