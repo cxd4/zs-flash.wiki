@@ -21,7 +21,7 @@ Some other values have been tested but are unstable (particularly, seem to crash
 This field of the save data seems to be ignored and replaced by the game when loading the file data, unless it was saved by an owl statue which does need to remember the exact day and time to pick up the game off at.
 
 ## Relevant Bits
-file[0x0018]31..0
+file[0x0018:0x001B]31..0
 
 ## Derived Cheat Codes
 
