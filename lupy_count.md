@@ -19,7 +19,7 @@ zs $filepath -r 32767 # Who cares about wallets anyway?
 Cannot seem to remember what happens if a negative amount of rupees is specified.
 
 ## Relevant Bits
-file[0x003A]15..0
+file[0x003A:0x003B]15..0
 
 ## Derived Cheat Codes
 
