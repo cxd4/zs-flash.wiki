@@ -1,5 +1,5 @@
 ## Significance
-`scene_no` is the game code's identifier for Link's location in the world of Termina as of the last save.
+`scene_no` is the game code's identifier for Link's location as of the last save.
 
 ## Syntax
 I have yet to implement this into the save editor, because I have yet to see it change anything about the game (even through a GameShark while already loaded).  It mostly seems to be an idle record of where in the world Link was as of the last time the saved data was written, until I can find something active about it that affects the game so that I can test it and have something to implement it for.
@@ -22,7 +22,7 @@ I still need to confirm what, if any, effects that changes to this field will ha
 Until then, this page exists mostly just because it is the very first 4 bytes of the entire flash.
 
 ## Relevant Bits
-file[0x0000]31..0 # only low []15..0 of []31..0 ??
+file[0x0000:0x0003]31..0 # only low []15..0 of []31..0 ??
 
 ## Derived Cheat Codes
 
@@ -36,7 +36,7 @@ In effect, these codes are useless in action, but they do document the RDRAM add
 | 811EEE80 0000 811EEE82 ???? | USA (preview) |
 | 811EF670 0000 811EF672 ???? | USA           |
 | 811ED830 0000 811ED832 ???? | USA (GC)      |
-| 8123F790 0000 8123F792 ???? | EUR (debug)   |
 | 811E6B50 0000 811E6B52 ???? | EUR (1.0)     |
 | 811E6EF0 0000 811E6EF2 ???? | EUR (1.1)     |
 | 811E5480 0000 811E5482 ???? | EUR (GC)      |
+| 8123F790 0000 8123F792 ???? | EUR (debug)   |
