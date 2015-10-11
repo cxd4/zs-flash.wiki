@@ -17,7 +17,7 @@ This probably is a remnant of the SRAM save file format for _The Legend of Zelda
 It has not yet been confirmed whether this is a 16-bit signed or unsigned integer.
 
 ## Relevant Bits
-file[0x003C]15..0
+file[0x003C:0x003D]15..0
 
 ## Derived Cheat Codes
 
