@@ -9,7 +9,7 @@ I have yet to implement this into the save editor, because I have yet to see it 
 |   hex.   |       World Map Location       | Method of Saving |
 | -------- | ------------------------------ | ---------------- |
 | 00001C00 | Prologue                       | file creation    |
-| 00005400 | Terminal Field                 | defeated Majora  |
+| 00005400 | Termina Field                  | defeated Majora  |
 | 0000C400 | Forest to Termina              | file first load  |
 | 0000D800 | South Clock Town               | Song of Time     |
 | 0000D810 | South Clock Town (???)         | owl statue?      |
