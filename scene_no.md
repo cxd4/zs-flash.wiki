@@ -6,14 +6,12 @@ I have yet to implement this into the save editor, because I have yet to see it 
 
 ## Observed Values
 
-|   hex.   |       World Map Location       | Method of Saving |
-| -------- | ------------------------------ | ---------------- |
-| 00001C00 | Prologue                       | file creation    |
-| 00005400 | Termina Field                  | defeated Majora  |
-| 0000C400 | Forest to Termina              | file first load  |
-| 0000D800 | South Clock Town               | Song of Time     |
-| 0000D810 | South Clock Town (???)         | owl statue?      |
-| 0000???? | any                            | during game play |
+| hex. |       World Map Location       | Method of Saving |
+| ----:| ------------------------------ | ---------------- |
+| 1C00 | Prologue                       | file creation    |
+| 5400 | Termina Field                  | defeated Majora  |
+| C400 | Forest to Termina              | file first load  |
+| D800 | South Clock Town               | Song of Time     |
 
 ## Notes
 
@@ -26,7 +24,9 @@ file[0x0000:0x0003]31..0 # only low []15..0 of []31..0 ??
 
 ## Derived Cheat Codes
 
-In effect, these codes are useless in action, but they do document the RDRAM address where the loaded flash starts so that any other cheat code based on this save editor can be derived instantly.
+These codes are mostly to document the RDRAM address where the loaded flash starts so that any other cheat code based on this save editor can be derived instantly.  (For example, the cheat for the normal USA ROM begins at DRAM address 1EF670; therefore, that is the starting point in RDRAM where the saved flash memory is loaded and maintained, which is subtracted from the effective addresses of other cheat codes found using this editor.)
+
+While simply writing these values to flash memory appears to have no effect, constantly forcing them with a GameShark while playing does seem to lock Link down to only one map, no matter what doors he tries to exit through.
 
 |          GameShark          |  ROM Version  |
 | --------------------------- | ------------- |
