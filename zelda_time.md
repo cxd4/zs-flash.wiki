@@ -36,7 +36,7 @@ The most precise interval for whole-number seconds seems to be 0x0200 (675 secon
 Apparently, the basic unit seems to be 675/512 = 1 + 163/512 = +1.318359375 seconds.
 
 ## Relevant Bits
-file[0x000C]15..0
+file[0x000C:0x000D]15..0
 
 ## Derived Cheat Codes
 
