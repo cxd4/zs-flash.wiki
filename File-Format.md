@@ -99,7 +99,7 @@ Basically, all 16 of these sections have the exact same type of data (except for
 | 0F5C | 0F5F |  31..0 |[[area_arrival]]
 | 0F60 | 0F63 |  31..0 |[[cloud_clear]]
 | 0F64 | 0FEB
-| 0FEC | 0FF4 |        |[[numbers_table]]
+| 0FEC | 0FF4 |        |[[numbers_table]]         | -l   | lottery ticket wins
 | 0FF5 | 0FFA |  47..0 |[[kinsta_color_table]]
 | 0FFB | 0FFF |  39..0 |[[bombers_aikotoba_table]]
 | 1000 | 1001 |  15..0 |[[spot_no]]
