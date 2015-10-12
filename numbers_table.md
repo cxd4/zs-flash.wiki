@@ -2,8 +2,8 @@
 `numbers_table` is the game code's identifier for the winning lottery numbers for each night in West Clock Town's lottery shop.
 
 ## Syntax
-* `zs $filepath -l $DAY_NUMBER` -- Prints the current winning lottery numbers for the given day (whose number in this command is zero-indexed and must be between 0 to 2).
-* `zs $filepath -l $DAY_NUMBER (uint8_t) (uint8_t) (uint8_t)` -- Interprets the three extra parameters as whole numbers and stores the resulting integers to the game data's table row of winning lottery numbers relevant to the specified day, if said integers fall within the range of values representable by a zero-extended byte in MIPS (0x00 <= x <= 0xFF).
+* `zs $filepath -l (unsigned int)` -- Prints the current winning lottery numbers for the given day (whose number in this command is zero-indexed and must be between 0 to 2).
+* `zs $filepath -l (unsigned int) (uint8_t) (uint8_t) (uint8_t)` -- Interprets the three extra parameters as whole numbers and stores the resulting integers to the game data's table row of winning lottery numbers relevant to the specified day, if said integers fall within the range of values representable by a zero-extended byte in MIPS (0x00 <= x <= 0xFF).
 
 ## Example Inputs
 ```
