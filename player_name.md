@@ -20,7 +20,9 @@ Be very careful with this command.  The utility requires a hexadecimal, rather t
 
 Link's name can store a maximum of only 8 characters.  If fewer characters are desired, use spaces to "null-terminate" the name string, as there is no null byte in the character set outlined in the below table.
 
+<a name="codepage">
 The only characters whose code points are universal to all releases of the game are decimal digit characters:  `0123456789`.  Anything else requires consideration of which version of the game is played.
+</a>
 
 | Hex | EUR | USA | JAP |
 | ---:| --- | --- | --- |
@@ -80,64 +82,64 @@ The only characters whose code points are universal to all releases of the game 
 |  35 | r   | r   | わ wa
 |  36 | s   | s   | を wo
 |  37 | t   | t   | ん n
-|  38 | u   | u   | ぁ (small a)
-|  39 | v   | v   | ぃ (small i)
-|  3A | w   | w   | ぅ (small u)
-|  3B | x   | x   | ぇ (small e)
-|  3C | y   | y   | ぉ (small o)
-|  3D | z   | z   | っ (small tu)
-|  3E | SPC | SPC | ゃ (small ya)
-|  3F | -   | -   | ゅ (small yu)
-|  40 | .   | .   | ょ (small yo)
+|  38 | u   | u   | ぁ
+|  39 | v   | v   | ぃ
+|  3A | w   | w   | ぅ
+|  3B | x   | x   | ぇ
+|  3C | y   | y   | ぉ
+|  3D | z   | z   | っ
+|  3E | SPC | SPC | ゃ
+|  3F | -   | -   | ゅ
+|  40 | .   | .   | ょ
 |  41 | :   | :   | が ga
-|  42 | À   |     | ぎ gi
-|  43 | Á   |     | ぐ gu
-|  44 | Â   |     | げ ge
-|  45 | Ä   |     | ご go
-|  46 | Ç   |     | ざ za
-|  47 | È   |     | じ zi
-|  48 | É   |     | ず zu
-|  49 | Ê   |     | ぜ ze
-|  4A | Ë   |     | ぞ zo
-|  4B | Ì   |     | だ da
-|  4C | Í   |     | ぢ di
-|  4D | Î   |     | づ du
-|  4E | Ï   |     | で de
-|  4F | Ñ   |     | ど do
-|  50 | Ò   |     | ば ba
-|  51 | Ó   |     | び bi
-|  52 | Ô   |     | ぶ bu
-|  53 | Ö   |     | べ be
-|  54 | Ù   |     | ぼ bo
-|  55 | Ú   |     | ぱ pa
-|  56 | Û   |     | ぴ pi
-|  57 | Ü   |     | ぷ pu
-|  58 | ß   |     | ぺ pe
-|  59 | à   |     | ぽ po
-|  5A | á   |     | ア a
-|  5B | â   |     | イ i
-|  5C | ä   |     | ウ u
-|  5D | ç   |     | エ e
-|  5E | è   |     | オ o
-|  5F | é   |     | カ ka
-|  60 | ê   |     | キ ki
-|  61 | ë   |     | ク ku
-|  62 | ì   |     | ケ ke
-|  63 | í   |     | コ ko
-|  64 | î   |     | サ sa
-|  65 | ï   |     | シ si
-|  66 | ñ   |     | ス su
-|  67 | ò   |     | セ se
-|  68 | ó   |     | ソ so
-|  69 | ô   |     | タ ta
-|  6A | ö   |     | チ ti
-|  6B | ù   |     | ツ tu
-|  6C | ú   |     | テ te
-|  6D | û   |     | ト to
-|  6E | ü   |     | ナ na
-|  6F | ¡   |     | ニ ni
-|  70 | ¿   |     | ヌ nu
-|  71 | ª   |     | ネ ne
+|  42 | À   | À   | ぎ gi
+|  43 | Á   | È?  | ぐ gu
+|  44 | Â   | Ì?  | げ ge
+|  45 | Ä   | Ñ?  | ご go
+|  46 | Ç   | Ò?  | ざ za
+|  47 | È   | Ù?  | じ zi
+|  48 | É   | ß?  | ず zu
+|  49 | Ê   | à?  | ぜ ze
+|  4A | Ë   | á?  | ぞ zo
+|  4B | Ì   | â?  | だ da
+|  4C | Í   | ä?  | ぢ di
+|  4D | Î   | ç?  | づ du
+|  4E | Ï   | è?  | で de
+|  4F | Ñ   | é?  | ど do
+|  50 | Ò   | ê?  | ば ba
+|  51 | Ó   | ë?  | び bi
+|  52 | Ô   | ì?  | ぶ bu
+|  53 | Ö   | í?  | べ be
+|  54 | Ù   | ñ?  | ぼ bo
+|  55 | Ú   | ó?  | ぱ pa
+|  56 | Û   | ô?  | ぴ pi
+|  57 | Ü   | ö?  | ぷ pu
+|  58 | ß   | ù?  | ぺ pe
+|  59 | à   | ú?  | ぽ po
+|  5A | á   | û?  | ア a
+|  5B | â   | ü?  | イ i
+|  5C | ä   | *?  | ウ u
+|  5D | ç   | *?  | エ e
+|  5E | è   | *?  | オ o
+|  5F | é   | *?  | カ ka
+|  60 | ê   | *?  | キ ki
+|  61 | ë   | *?  | ク ku
+|  62 | ì   | *?  | ケ ke
+|  63 | í   | *?  | コ ko
+|  64 | î   | *?  | サ sa
+|  65 | ï   | *?  | シ si
+|  66 | ñ   | *?  | ス su
+|  67 | ò   | *?  | セ se
+|  68 | ó   | *?  | ソ so
+|  69 | ô   | *?  | タ ta
+|  6A | ö   | *?  | チ ti
+|  6B | ù   | *?  | ツ tu
+|  6C | ú   | *?  | テ te
+|  6D | û   | *?  | ト to
+|  6E | ü   | *?  | ナ na
+|  6F | ¡   | *?  | ニ ni
+|  70 | ¿   | *?  | ヌ nu
+|  71 | ª   | *?  | ネ ne
 |  72 |     |     | ノ no
 |  73 |     |     | ハ ha
 |  74 |     |     | ヒ hi
@@ -160,15 +162,15 @@ The only characters whose code points are universal to all releases of the game 
 |  85 |     |     | ワ wa
 |  86 |     |     | ヲ wo
 |  87 |     |     | ン n
-|  88 |     |     | ァ (small a)
-|  89 |     |     | ィ (small i)
-|  8A |     |     | ゥ (small u)
-|  8B |     |     | ェ (small e)
-|  8C |     |     | ォ (small o)
-|  8D |     |     | ッ (small tu)
-|  8E |     |     | ャ (small ya)
-|  8F |     |     | ュ (small yu)
-|  90 |     |     | ョ (small yo)
+|  88 |     |     | ァ
+|  89 |     |     | ィ
+|  8A |     |     | ゥ
+|  8B |     |     | ェ
+|  8C |     |     | ォ
+|  8D |     |     | ッ
+|  8E |     |     | ャ
+|  8F |     |     | ュ
+|  90 |     |     | ョ
 |  91 |     |     | ガ ga
 |  92 |     |     | ギ gi
 |  93 |     |     | グ gu
@@ -261,20 +263,13 @@ The only characters whose code points are universal to all releases of the game 
 |  EA |     |     | .   |
 |  EB |     |     | /   |
 
+*USA code points between 0x42 to 0x71 may differ.  In the GC version, they take after the characters they represent in the PAL or European versions.  For the original Nintendo 64 release, they are undefined between code points 0x5C and 0x71.
+
+**Blank or missing table cells or rows indicate indefinite values.  They are probably missing in the font set used by the game for writing text in the file select screen, but they may sometimes show up as button icons or other figurine glyphs during the game when another character calls Link by his name.
+
 ## Relevant Bits
 file[0x002C:0x0033]63..0
 
 ## Derived Cheat Codes
 
-|   GameShark   |  ROM Version  |
-| ------------- |:------------- |
-|               | JAP (1.0)     |
-|               | JAP (1.1)     |
-|               | JAP (GC)      |
-|               | USA (preview) |
-|               | USA           |
-|               | USA (GC)      |
-|               | EUR (1.0)     |
-|               | EUR (1.1)     |
-|               | EUR (GC)      |
-|               | EUR (debug)   |
+Do we care to have a cheat code for this?
