@@ -16,9 +16,9 @@
 
 ## Notes
 
-As with the case of _The Legend of Zelda:  Ocarina of Time_, this "item count" table is needed to store how much ammunition (in general) of a particular item Link has.  The only thorough difference between the predecessor and sequel games so far as this goes is the ordering of the item objects.  For example, `0x00` is the ID for the "Ocarina of Time" item for _The Legend of Zelda:  Majora's Mask_, but it is the ID for a different item represented in the SRAM game data for the preceding game.
+As with the case of _The Legend of Zelda:  Ocarina of Time_, this "item count" table is needed to store how much ammunition (in general) of a particular item Link has.  The only thorough difference between the predecessor and sequel games so far as this goes is the ordering of the item objects.  For example, `0x00` is the ID for the "Ocarina of Time" item for _The Legend of Zelda:  Majora's Mask_, but it is the ID for a different item represented in the SRAM game data for the preceding Zelda game.
 
-The general rule of thumb is:  The offset into this `item_count` register is the same as the ID number of the item whose ammunition it is counting.  For example, the Bombchu inventory item has an ID number of 0x07 (again, not the case for the older Zelda game), so `&item_count[0x07]` references where the number of bombs in Link's inventory is stored.  Another more arbitrary example is the Ocarina of Time itself, whose item ID in this game is 0x00, so `&item_count[0x00]` refers to how many ocarinas (of Time) Link possesses.  Obviously, this sort of use for inventory hacking is not quite beneficial.
+The general rule of thumb is:  The offset into this `item_count` register is the same as the ID number of the item whose ammunition it is counting.  For example, the Bombchu inventory item has an ID number of 0x07 (again, not the case for the older Zelda game), so `&item_count[0x07]` references where the number of bombchu in Link's inventory is stored.  Another more arbitrary example is the Ocarina of Time itself, whose item ID in this game is 0x00, so `&item_count[0x00]` refers to how many ocarinas (of Time) Link possesses.  Obviously, this sort of use for inventory hacking is not quite beneficial.
 
 <a name="inventory-offsets">
 Here is a complete table of the usable offsets into the count array:
