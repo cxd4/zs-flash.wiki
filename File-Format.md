@@ -85,6 +85,7 @@ Basically, all 16 of these sections have the exact same type of data (except for
 | 004C | 005B | 127..0 |[[register_item]]
 | 005C | 006B | 127..0 |[[register_item_pt]]
 | 006C | 006D |  15..0 |[[equip_item]]
+| 006E | 006F
 | 0070 | 0087 |        |[[item_register]] (items)
 | 0088 | 009F |        |[[item_register]] (masks)
 | 00A0 | 00B7 |        |[[item_count]]
