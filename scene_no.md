@@ -136,7 +136,7 @@ While simply writing these values to flash memory appears to have no effect, con
 | --------------------------- | ------------- |
 | 811EF460 0000 811EF462 ???? | JAP (1.0)     |
 | 811EF710 0000 811EF712 ???? | JAP (1.1)     |
-| 811ED820 0000 811ED822 ???? | JAP (GC)      |
+| 811ED830 0000 811ED832 ???? | JAP (GC)      |
 | 811EEE80 0000 811EEE82 ???? | USA (preview) |
 | 811EF670 0000 811EF672 ???? | USA           |
 | 811ED830 0000 811ED832 ???? | USA (GC)      |
