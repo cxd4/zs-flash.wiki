@@ -31,7 +31,7 @@ Besides the obvious incompatibility of most of these object ID numbers with that
 | Fire Arrow                               |   02 |     02 |
 | Ice Arrow                                |   03 |     03 |
 | Light Arrow                              |   04 |     04 |
-| _Fairy Ocarina_                          |   05 |     05 |
+| _妖精のオカリナ_                            |   05 |     05 |
 | Bomb                                     |   06 |     06 |
 | Bombchu                                  |   07 |     07 |
 | Deku Stick                               |   08 |     08 |
@@ -136,23 +136,49 @@ The above table is complete for all in-range inputs to the inventory sub-screen 
 | Razor Sword                              |   6D |     4E |
 | Gilded Sword                             |   6E |     4F |
 | _折れた巨人のナイフ_                        |   6F |     50 |
-| Hylian Shield                            |   70 |     51 |
+| Hero's Shield                            |   70 |     51 |
 | Mirror Shield                            |   71 |     52 |
-| _ミラーシールド_                             |   72 |   N/A |
-| Quiver (30 arrows)                       |   73 |     53 |
-| Quiver (40 arrows)                       |   74 |     54 |
-| Quiver (50 arrows)                       |   75 |     55 |
-| Bomb Bag (20 bombs)                      |   76 |     56 |
-| Bomb Bag (30 bombs)                      |   77 |     57 |
-| Bomb Bag (40 bombs)                      |   78 |     58 |
+| _ミラーシールド_                             |   72 |    N/A |
+| Quiver (holds 30)                        |   73 |     53 |
+| Quiver (holds 40)                        |   74 |     54 |
+| Quiver (holds 50)                        |   75 |     55 |
+| Bomb Bag (holds 20)                      |   76 |     56 |
+| Bomb Bag (holds 30)                      |   77 |     57 |
+| Bomb Bag (holds 40)                      |   78 |     58 |
 | _ボス部屋のカギ_ (99 rupees)               |   79 |     59 |
 | _ボス部屋のカギ_ (200 rupees)              |   7A |     5A |
 | _ボス部屋のカギ_ (500 rupees)              |   7B |     5B |
 | _ボス部屋のカギ_ (fishing rod)             |   7C |     5C |
 | Odolwa's Remains                         |   7D |     5D |
 | Goht's Remains                           |   7E |     5C |
-| Gyrog's Remains                          |   7F |     5F |
+| Gyorg's Remains                          |   7F |     5F |
 | Twinmold's Remains                       |   80 |     60 |
+| Sonata of Awakening                      |   81 |     61 |
+| Goron Lullaby                            |   82 |     62 |
+| New Wave Bossa Nova                      |   83 |     63 |
+| Elegy of Emptiness                       |   84 |     64 |
+| Oath to Order                            |   85 |     65 |
+| _闇のノクターン_                            |   86 |     66 |
+| Song of Time                             |   87 |     67 |
+| Song of Healing                          |   88 |     68 |
+| Epona's Song                             |   89 |     69 |
+| Song of Soaring                          |   8A |     6A |
+| Song of Storms                           |   8B |     6B |
+| 太陽の歌                                  |   8C |     6C |
+| Bombers' Notebook                        |   8D |     6D |
+| _黄金のスタルチュラ_                         |   8E |     6E |
+| _Piece of Heart_                         |   8F |     6F |
+| _ハートのかけら_                            |   90 |     70 |
+| _太陽の歌_                                |   91 |     71 |
+| _時の歌_                                  |   92 |     72 |
+| _Lullaby Intro_                          |   93 |     73 |
+| Big Key                                  |   94 |     74 |
+| Compass                                  |   95 |     75 |
+| Dungeon Map                              |   96 |     76 |
+| Stray Fairies                            |   97 |     77 |
+| _ボス部屋のカギ_                            |   98 |     78 |
+| _ボス部屋のカギ_                            |   99 |     79 |
+| _ボス部屋のカギ_                            |   9A |     7A |
 
 ## Relevant Bits
 file[0x0070:0x009F] # 70h:87h items; 88h:9Fh masks
