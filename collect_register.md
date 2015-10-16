@@ -68,7 +68,7 @@ file[0x00BC:0x00BF]31..0
 |                             | USA (preview) |
 | 811EF72C ???? 811EF72E ???? | USA           |
 |                             | USA (GC)      |
-|                             | EUR (debug)   |
 |                             | EUR (1.0)     |
 |                             | EUR (1.1)     |
 |                             | EUR (GC)      |
+|                             | EUR (debug)   |
