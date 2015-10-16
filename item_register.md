@@ -31,19 +31,19 @@ Besides the obvious incompatibility of most of these object ID numbers with that
 | Fire Arrow                               |   02 |     02 |
 | Ice Arrow                                |   03 |     03 |
 | Light Arrow                              |   04 |     04 |
-|                                          |   05 |     05 |
+| _Fairy Ocarina_                          |   05 |     05 |
 | Bomb                                     |   06 |     06 |
 | Bombchu                                  |   07 |     07 |
 | Deku Stick                               |   08 |     08 |
 | Deku Nut                                 |   09 |     09 |
 | Magic Beans                              |   0A |     0A |
-|                                          |   0B |     0B |
+| _ロングフック_                              |   0B |     0B |
 | Powder Keg                               |   0C |     0C |
 | Pictograph Box                           |   0D |     0D |
 | Lens of Truth                            |   0E |     0E |
 | Hookshot                                 |   0F |     0F |
 | Great Fairy's Sword                      |   10 |     10 |
-|                                          |   11 |     11 |
+| _妖精のパチンコ_                            |   11 |     11 |
 | Empty Bottle                             |   12 |     12 |
 | Red Potion                               |   13 |     13 |
 | Green Potion                             |   14 |     14 |
@@ -54,7 +54,7 @@ Besides the obvious incompatibility of most of these object ID numbers with that
 | Milk (1/2)                               |   19 |     19 |
 | Fish                                     |   1A |     1A |
 | Bug                                      |   1B |     1B |
-|                                          |   1C |     1C |
+| _Blue Fire_                              |   1C |     1C |
 | Poe                                      |   1D |     1D |
 | Big Poe                                  |   1E |     1E |
 | Spring Water                             |   1F |     1F |
@@ -62,48 +62,30 @@ Besides the obvious incompatibility of most of these object ID numbers with that
 | Zora Egg                                 |   21 |     21 |
 | Gold Dust                                |   22 |     22 |
 | Magical Mushroom                         |   23 |     23 |
-|                                          |   24 |        |
-|                                          |   25 |        |
+| (duplicate of 29h)                       |   24 |        |
+| (duplicate of 29h)                       |   25 |        |
 | Sea Horse                                |   26 |     24 |
 | Chateau Romani                           |   27 |     25 |
-|                                          |   28 |        |
-|                                          |   29 |        |
-|                                          |   2A |        |
-|                                          |   2B |        |
-|                                          |   2C |        |
-|                                          |   2D |        |
-|                                          |   2E |        |
-|                                          |   2F |        |
+| _ハイラルどじょう_                           |   28 |     26 |
+| _オババのドリンク_                           |   29 |     27 |
+| (more reserved bottle duplicates of 29h) |  ... |    N/A |
 | Moon's Tear                              |   30 |     28 |
 | Land Title Deed                          |   31 |     29 |
 | Swamp Title Deed                         |   32 |     2A |
 | Mountain Title Deed                      |   33 |     2B |
 | Ocean Title Deed                         |   34 |     2C |
-|                                          |   35 |        |
-|                                          |   36 |        |
-|                                          |   37 |        |
-|                                          |   38 |        |
-|                                          |   39 |        |
+| _密猟者のコギリ_                            |   35 |        |
+| _折れたゴロン刀_                            |   36 |        |
+| _処方せん_                                |   37 |        |
+| _メダマガエル_                              |   38 |        |
+| _特製本生目楽_                             |   39 |        |
 | Room Key                                 |   3A |     2D |
 | Special Delivery to Mama                 |   3B |     2E |
-| Letter to Kafei                          |   ?? |     2F |
-| Pendant of Memories                      |   ?? |     30 |
-|                                          |   3E |     ?? |
-|                                          |   3F |        |
-|                                          |   40 |        |
-|                                          |   41 |        |
-|                                          |   42 |        |
-|                                          |   43 |        |
-|                                          |   44 |        |
-|                                          |   45 |        |
-|                                          |   46 |        |
-|                                          |   47 |        |
-|                                          |   48 |        |
-|                                          |   49 |        |
-|                                          |   4A |        |
-|                                          |   4B |        |
-|                                          |   4C |        |
-|                                          |   4D |        |
+| ... (duplicate reserved quest items)     |  ... |    N/A |
+| Letter to Kafei                          |   44 |     2F |
+| Pendant of Memories                      |   45 |     30 |
+| ... (duplicate reserved quest items)     |  ... |:   N/A |
+| 月の石 (map, possibly the last duplicate) |   4D |     31 |
 | Deku Mask                                |   4E |     32 |
 | Goron Mask                               |   4F |     33 |
 | Zora Mask                                |   50 |     34 |
@@ -132,6 +114,45 @@ Besides the obvious incompatibility of most of these object ID numbers with that
 | no assignment                            |   FF |     FF |
 
 It probably is no coincidence that the "items" half of this list corresponds well to the linear positioning of where the game maps those objects into the Items sub-screen.
+
+As can be inferred from the beta object gaps of duplicate, consecutive item objects, the developers probably had just copy-pasted the same instance of a given object over and over to pre-allocate space in the fixed vector for future ideas on items to implement, change or rearrange.
+
+For example, many of the (later removed) bottled items all refer to ["Granny's Drink"](https://tcrf.net/The_Legend_of_Zelda:_Majora%27s_Mask/Unused_Items#.2827.29_-_Granny.27s_Drink), so it's quite plausible that this placeholder value was repeatedly copied and pasted to fixate space in the SRAM and later edited and replaced with new bottled items introduced with the latter N64 Zelda game as new game design ideas came along.
+
+There appears to be a similar class of objects for the "quest items" as well.  All of the unused or reserved items in this space are assigned the text which refers to the "Moon Stone", written in Japanese.  One of the quest item slots is given the text "Moon's **Tear**", instead of "stone", and the icon for the Moon's Tear is a little smaller than the one for the Moon Stone.  (This simply implies that the copy-pasta was all done before the item's name, role and likely the acquisition through game play were all changed.)  There is also one item, not removed in the USA or PAL releases of the game, which also has this copy-pasta'd "Moon Stone" label in Japanese, but the object and picture itself refers simply to a generic world map texture.
+
+The above table is complete for all in-range inputs to the inventory sub-screen mappings.  Other sub-screen and quest status objects (e.g., Link's sword and shield, dungeon map and fairies, rupee wallet icons...) can incorrectly be mapped to the item vector bytes as well by using values beyond those listed in the table above.  In doing so, this is probably a memory leak in several of the game's tables, as the actual ID numbers for referencing equipment upgrades and other quest status features are zero-based and much smaller than the identifiers given in the following table.  (Although, said IDs are nonetheless legal, of course, so they are at least relevant to a single consolidated texture array of icons for each object so that some sort of picture will be drawn in the Masks and Items sub-screens.)
+
+| Official Name (in English, if available) | Beta | Modern |
+| ---------------------------------------- | ----:| ------:|
+| ... (continued from the previous table)
+| _風のメダル_                               |   66 |     4A |
+| _炎のメダル_                               |   67 |     4B |
+| _氷のメダル_                               |   68 |     4C |
+| _ゴロン太鼓_                               |   69 |    N/A |
+| _ゾーラのギター_                            |   6A |    N/A |
+| _ナッツのラッパ_                             |   6B |    N/A |
+| Kokiri Sword                             |   6C |     4D |
+| Razor Sword                              |   6D |     4E |
+| Gilded Sword                             |   6E |     4F |
+| _折れた巨人のナイフ_                        |   6F |     50 |
+| Hylian Shield                            |   70 |     51 |
+| Mirror Shield                            |   71 |     52 |
+| _ミラーシールド_                             |   72 |   N/A |
+| Quiver (30 arrows)                       |   73 |     53 |
+| Quiver (40 arrows)                       |   74 |     54 |
+| Quiver (50 arrows)                       |   75 |     55 |
+| Bomb Bag (20 bombs)                      |   76 |     56 |
+| Bomb Bag (30 bombs)                      |   77 |     57 |
+| Bomb Bag (40 bombs)                      |   78 |     58 |
+| _ボス部屋のカギ_ (99 rupees)               |   79 |     59 |
+| _ボス部屋のカギ_ (200 rupees)              |   7A |     5A |
+| _ボス部屋のカギ_ (500 rupees)              |   7B |     5B |
+| _ボス部屋のカギ_ (fishing rod)             |   7C |     5C |
+| Odolwa's Remains                         |   7D |     5D |
+| Goht's Remains                           |   7E |     5C |
+| Gyrog's Remains                          |   7F |     5F |
+| Twinmold's Remains                       |   80 |     60 |
 
 ## Relevant Bits
 file[0x0070:0x009F] # 70h:87h items; 88h:9Fh masks
