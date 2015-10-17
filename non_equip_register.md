@@ -22,7 +22,7 @@
 
 In the preceding game, _The Legend of Zelda:  Ocarina of Time_, it was possible to configure Link's equipment (the sword, shield, tunic and boots), but there were also non-configurable equipment upgrades like the wallet size and quiver.  For the time being, it is presumed that this `non_equip_register` label refers to upgrades that can't be manually equipped (i.e., permanent upgrades) and may have been inherited from the SRAM game data format of the prior Zelda game.
 
-Throughout various finished and unfinished game files alike, most of the bits in this word appear unused or completely irrelevant, despite attempts to reverse-engineer all of them.  Due to the inability to conclude a definitive purpose of this save data field beyond only a few binary flags, this utility will expect currently just a string which represents a hexadecimal--not a binary number read as done with the following [collect_register] data field (which is much more thoroughly documented).
+Throughout various finished and unfinished game files alike, most of the bits in this word appear unused or completely irrelevant, despite attempts to reverse-engineer all of them.  Due to the inability to conclude a definitive purpose of this save data field beyond only a few binary flags, this utility will expect currently just a string which represents a hexadecimal--not a binary number read as done with the following [[collect_register]] data field (which is much more thoroughly documented).
 
 ## Relevant Bits
 file[0x00B8:0x00BB]31..0
