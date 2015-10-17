@@ -78,7 +78,7 @@ Basically, all 16 of these sections have the exact same type of data (except for
 | 0043 | 0043 |   7..0 |[[ocarina_round]]
 | 0044 | 0044 |   7..0 |[[first_memory]]
 | 0045
-| 0046 | 0047 |  15..0 |[[memory_warp_point]]
+| 0046 | 0047 |  15..0 |[[memory_warp_point]]     | -o   | owl statues contact
 | 0048 | 0048 |   7..0 |[[last_warp_point]]
 | 0049
 | 004A | 004B |  15..0 |[[scene_data_ID]]
