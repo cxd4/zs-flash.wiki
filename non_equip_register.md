@@ -1,0 +1,45 @@
+## Significance
+`non_equip_register` is the game code's identifier for Link's non-configurable equipment (wallet, quiver and bomb bag upgrades and possibly other fields yet to be discovered).
+
+## Syntax
+* `zs $filepath -U` -- Prints the current value from the file data.
+* `zs $filepath -U (uint32_t)` -- Interprets the extra string parameter as an unsigned hexadecimal and stores the resulting integer to the relevant bits, if said integer falls within the range of values representable by a zero-extended word in MIPS (0x00000000 <= x <= 0xFFFFFFFF).
+
+## Example Inputs
+
+|    command    |                  comments
+| ------------- | -------------------------------------------
+| -U 0x00000003 | Have the Largest Quiver (50 arrows) only.
+| -U 0X00000018 | Have the Biggest Bomb Bag (30 bombs) only.
+| -U 00000006   | Biggest Bomb Bag in wrong quest status cell
+| -U 0000       | Child's Wallet (99 rupees)
+| -U 0x1000     | Adult's Wallet (200 rupees)
+| -U 00002000   | Giant's Wallet (500 rupees)
+| -U 0x0012201B | found in multiple completed save files
+| -U 0x120009   | found in debug "LINK" save file in ROM
+
+## Notes
+
+In the preceding game, _The Legend of Zelda:  Ocarina of Time_, it was possible to configure Link's equipment (the sword, shield, tunic and boots), but there were also non-configurable equipment upgrades like the wallet size and quiver.  For the time being, it is presumed that this `non_equip_register` label refers to upgrades that can't be manually equipped (i.e., permanent upgrades) and may have been inherited from the SRAM game data format of the prior Zelda game.
+
+Throughout various finished and unfinished game files alike, most of the bits in this word appear unused or completely irrelevant, despite attempts to reverse-engineer all of them.  Due to the inability to conclude a definitive purpose of this save data field beyond only a few binary flags, this utility will expect currently just a string which represents a hexadecimal--not a binary number read as done with the following [collect_register] data field (which is much more thoroughly documented).
+
+## Relevant Bits
+file[0x00B8:0x00BB]31..0
+
+## Derived Cheat Codes
+
+Have the largest quiver, biggest bomb bag and the Giant's Wallet.
+
+|   GameShark   |  ROM Version  |
+| ------------- |:------------- |
+|               | JAP (1.0)     |
+|               | JAP (1.1)     |
+|               | JAP (GC)      |
+|               | USA (preview) |
+| 811EF72A 201B | USA           |
+|               | USA (GC)      |
+|               | EUR (1.0)     |
+|               | EUR (1.1)     |
+|               | EUR (GC)      |
+|               | EUR (debug)   |
