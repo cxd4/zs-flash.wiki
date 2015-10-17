@@ -27,7 +27,7 @@ To force the winning ticket numbers to 111 for the first night:
 | --------------------------- | ------------- |
 | 811F044C 0101 801F044E 0001 | JAP (1.0)     |
 | 811F06FC 0101 801F06FE 0001 | JAP (1.1)     |
-| 811EE80C 0101 801EE80E 0001 | JAP (GC)      |
+| 811EE81C 0101 801EE81E 0001 | JAP (GC)      |
 | 811EFE6C 0101 801EFE6E 0001 | USA (preview) |
 | 811F065C 0101 801F065E 0001 | USA           |
 | 811EE81C 0101 801EE81E 0001 | USA (GC)      |
