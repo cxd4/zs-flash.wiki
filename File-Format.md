@@ -89,7 +89,7 @@ Basically, all 16 of these sections have the exact same type of data (except for
 | 0070 | 0087 |        |[[item_register]] (items) | -I   | item subscreen table
 | 0088 | 009F |        |[[item_register]] (masks) | -I   | mask collection
 | 00A0 | 00B7 |        |[[item_count]]            | -i   | inventory (ammo)
-| 00B8 | 00BB |  31..0 |[[non_equip_register]]
+| 00B8 | 00BB |  31..0 |[[non_equip_register]]    | -U   | equipment upgrades
 | 00BC | 00BF |  31..0 |[[collect_register]]      | -q   | Quest Status flags
 | 00C0 | 00C9 |        |[[key_compass_map]]       | -d   | dungeon equipment
 | 00CA | 00D3 |        |[[key_register]]          | -k   | dungeon small keys
