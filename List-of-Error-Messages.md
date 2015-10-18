@@ -22,7 +22,7 @@ As of yet, this error has never been encountered in any sort of practice, nor is
 
 ### _File system flash read failed._
 
-While buffering the requested number of byte's from the disk's file system, an incomplete read occurred.  This may happen due to the program importing the file on 8-byte intervals and if the file size is not a multiple of 8 bytes (as any hardware-accurate N64 flash memory save should be...).
+While buffering the requested number of bytes from the disk's file system, an incomplete read occurred.  This may happen due to the program importing the file on 8-byte intervals and if the file size is not a multiple of 8 bytes (as any hardware-accurate N64 flash memory save should be...).
 
 It also can happen if the flash memory file is anything less than the N64's flash chip size:  131,072 bytes.  In this case, this error can safely be ignored, and the program will simply write the resulting file to have the correct hardware-accurate file size.  Some emulators like Project64 may store an unusually small save file if it is found that any further blocks in the file would all be null or 0 anyway.
 
@@ -52,7 +52,7 @@ A given command flag was used in the process command string but unimplemented.
 
 Something like `zs $FILEPATH -r 99` should be perfectly valid and give Link 99 rupees.
 
-On the other hand, something like `zs $FILEPATH -? ???" is invalid, because there is no such switch as `-?` implemented yet.  (Of course, with the immense number of progress fields for this game to store in flash memory, it is hard to conceive that a finished version of this program would even have enough unimplemented or reserved flag switches for the occurrence of this error to be a reality.)
+On the other hand, something like `zs $FILEPATH -? ???"` is invalid, because there is no such switch as `-?` implemented yet.  (Of course, with the immense number of progress fields for this game to store in flash memory, it is hard to conceive that a finished version of this program would even have enough unimplemented or reserved flag switches for the occurrence of this error to be a reality.)
 
 ### _Too few arguments to this flag._
 
@@ -62,15 +62,15 @@ There is no error message or warning for passing too many flags (user annotation
 
 ### _Value too large for this input._
 
-Refer to the online documentation for the flag in question.  If the documented syntax explains that a `(uint8_t)` is to be supplied for a switch such as `-m`, but a command like `zs $FILE_PATH -m 256` is executed, then the request is erroneous because 256 exceeds either the minimum or the maximum boundary of values permissible for a zero-extended (unsigned) byte in MIPS.
+Refer to the online documentation for the flag in question.  If the documented syntax explains that a `(uint8_t)` is to be supplied for a switch such as `-m`, but a command like `zs $FILE_PATH -m 256` is executed, then the request is erroneous because 256 transcends either the minimum or the maximum boundary of values permissible for a zero-extended (unsigned) byte in the MIPS instruction set architecture rules.
 
 ### _Signed underflow of user input._
 
-Refer to the online documentation for the flag in question.  If the documented syntax explains that a signed type like `(int16_t)` is to be supplied, but instead a value like -32769 is given, then the request is erroneous because -32769 falls short of the minimum boundary of values permissible for a sign-extended halfword according to the rules of the MIPS instruction set architecture.
+Refer to the online documentation for the flag in question.  If the documented syntax explains that a signed type like `(int16_t)` is to be supplied, but instead a value like -32769 is given, then the request is erroneous because -32769 falls short of the minimum boundary of values permissible for a sign-extended halfword according to the rules of the MIPS ISA.
 
 ### _Signed overflowflow of user input._
 
-Refer to the online documentation for the flag in question.  If the documented syntax explains that a signed type like `(int16_t)` is to be supplied, but instead a value like +32769 is given, then the request is erroneous because +32769 exceeds the minimum boundary of values permissible for a sign-extended halfword according to the rules of the MIPS instruction set architecture.
+Refer to the online documentation for the flag in question.  If the documented syntax explains that a signed type like `(int16_t)` is to be supplied, but instead a value like +32769 is given, then the request is erroneous because +32769 exceeds the minimum boundary of values permissible for a sign-extended halfword according to the rules of the MIPS ISA.
 
 ### _No current error at this time._
 
