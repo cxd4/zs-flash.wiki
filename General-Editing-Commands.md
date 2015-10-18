@@ -2,7 +2,7 @@ Aside from the main documentation for the game's [file data progress storage](ht
 
 They include:  _erase_, _copy_, _new_, _swap_, and forcing the CPU endianness of the MIPS bytes.
 
-Note that the option switches will be ugly things like `-&` and `-|`, because the English-alphabetical letter flag names tend to be reserved for the vast pool of game data fields there is to edit.
+Note that the option switches will be ugly things like `-&` and `-|`, because the English-alphabetical letter flag names tend to be reserved for the vast pool of game progress fields.
 
 ### Minimalist File Update
 
