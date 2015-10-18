@@ -40,11 +40,11 @@ After the game's publication by Nintendo of Japan, the introduction of saving wi
 
 There is no direct way to prove whether the save file is "meant" to be loaded on the Japanese or non-Japanese ROM versions, as it seems quite possible to keep the saved data maintained in a way that either version will accept it as valid.  However, most people only care to edit saved data for File 1, so that is the default data pointer assumed when the edit utility starts up--though this can be changed by the user on a low level to point to any of the other 15 sections.
 
-<a name="format-table">
 Basically, all 16 of these sections have the exact same type of data (except for the 128-byte global settings which are easily administered through the game and not implemented in the edit utility).  Unless it's reserved (unused space meant for the possibility of future extensions), the 8192-byte section in question has the exact same rules and formatting of which byte does what (even for owl-saved data).
-</a>
 
-### Data Structure in each 4096-Byte Section ###
+<a name="format-table">
+### Data Structure in each 8192-Byte Section ###
+</a>
 
 | from |  to  |  bits  |   game state reference   | flag |      Significance
 | ---- | ---- | ------:| ------------------------ | ---- | ----------------------
