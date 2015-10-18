@@ -89,7 +89,7 @@ zs %SAVE_FILE% -N 0103030701030307
 ```
 ... to ...
 ```batch
-zs %SAVE_FILE% -N 103030701030307
+zs %SAVE_FILE% -N  103030701030307
 ```
 
 ## Where to go from here?
