@@ -52,11 +52,13 @@ For example:  If this command is so hard to remember, why write it?
 ```batch
 zs %SAVE_FILE% -Z -3 -N 0x0103030701030307
 ```
-Wouldn't this be easier to read and recognize?
+Wouldn't it be easier to read and recognize, for example, this?
 ```batch
 zs %SAVE_FILE% -ZeldaTimeRate -3 -NameFile1 0x0103030701030307
 ```
 Either variant behaves and performs equally, but only the single-letter version is documented throughout this wiki so as not to confuse people into thinking whole words are required.
+
+**Note:**  It does not have to be "ZeldaTimeRate" instead of Z.  The only thing that matters is that begins with a capital letter `Z`.  Whatever English expansion of the letter seems most memorable is left up to the user.
 
 ### Option 4:  Write comments.
 
