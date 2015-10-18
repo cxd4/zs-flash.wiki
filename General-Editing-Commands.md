@@ -45,7 +45,7 @@ Again, such an operation where the destination and source match is a null one.
 ### Force Output Endian
 
 Finally, there is this command.  The program has been written thoroughly to detect various byte orders within a 64-bit word boundary, but the two most important ones for most folks to know about are:
-* The "real" byte order, native to the big-endian MIPS CPU which the real Nintendo 64 hardware uses.  Most people who are more deeply involved with the N64 home-brew or demo scenes will probably have some device that can flash the genuine cartridge's flash RAM save chip to a file which they can then use utilities like this save editor to manipulate.
+* The "real" byte order, native to the big-endian MIPS CPU which the real Nintendo 64 hardware uses.  Most people who are more deeply involved with the N64 home-brew or demo scenes will probably have some device that can flash the genuine cartridge's flash RAM save chip to a file which they can then use utilities like this save editor on.
 * The "emulator" byte order, native to the x86 32-bit little endian used by the flash RAM support in Nemu64, Project64, 1964, Mupen64 and others.  The "tl;dr" for newbies will be that this is what they want, assuming they're using emulators.
 
 There is not much reason to document this command since the automatic endian detection at start-up is already quite reliable.  The only problem is if the entire save file is totally blank, in which case it is impossible to predict whether an inaccurate emulator or the real N64 generated it or which one the user intends to load the to-be-edited save file on to.
