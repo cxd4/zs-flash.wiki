@@ -98,4 +98,4 @@ zs %SAVE_FILE% -N  103030701030307
 
 That's all the basic advice on how to easily use and understand the program.
 
-Check out the game's flash memory [data encoding table](https://github.com/cxd4/zs-flash/wiki/File-Format#format-table) for information about what other game progress and other datum can be tweaked with this tool.
+Check out the game's flash memory [data encoding table](File-Format#format-table) for information about what other game progress and other datum can be tweaked with this tool.  There is also a set of more "global", [basic game file manipulation commands](General-Editing-Commands).
