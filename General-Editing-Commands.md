@@ -20,7 +20,7 @@ This command is useful when simply hex-editing the save file's machine code (ins
 * `zs $PATH "-&" (any) (any)` (as long as there are 4 arguments) will erase the entire file block but to all 1's:  `0xFF`, instead of the null byte (`0x00`).
 
 ### New
-* `zs $PATH "-|"` will re-randomize the winning Lottery Shop numbers (in West Clock Town), the Bombers' hideout password, and the Oceanside Spider House's colored masks shoot order (hidden heart piece when hunting for skulltul's in great bay) as if a brand new file was allocated by the game.
+* `zs $PATH "-|"` will re-randomize the winning Lottery Shop numbers (in West Clock Town), the Bombers' hideout password, and the Oceanside Spider House's colored masks shoot order (hidden heart piece when hunting for skulltulas in great bay) as if a brand new file was allocated by the game.
 * `zs $PATH "-|" (any)` will try (in this author's humble opinion, pretty convincingly) to conduct the actual ROM's process of initializing the bytes of a brand new file.
 * `zs $PATH "-|" "K[EEP]"` will do like the previous but preserve Link's inventory (items and masks).
 
