@@ -8,8 +8,8 @@ ZS.EXE "C:\Nemu64\Save\ZELDA MAJORA'S MASK.fla" -Z -3 -N 0x0103030701030307
 ```
 Here, the syntax is self-explanatory.
 * The file system locator (e.g., "C:\Program Files\...") for where the flash memory is stored is **always** the first parameter to `zs`.  Without a valid file path, nothing can work.
-* Any number of optional flags may follow.  The `-Z 3` freezes time in Termina, as explained later.
-* Another optional switch, `-N 0x0103030701030307`, changes Link's name to "13371337".
+* Any number of optional flags may follow.  The `-Z 3` freezes time in Termina.
+* A second option, `-N 0x0103030701030307`, changes Link's name to "13371337".
 
 First, there are a number of helpful methods to simplify this command to the human mind.
 
