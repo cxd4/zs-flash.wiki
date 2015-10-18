@@ -6,7 +6,7 @@ Note that the option switches will be ugly things like `-&` and `-|`, because th
 
 ### Minimalist File Update
 
-Executing `zs $FILE_PATH` with no flags or switches will simply load the flash RAM file, analyze it for machine byte order and validity, and do any fixes (if necessary) to File 1's checksum and [magic number](newf) to make sure the ROM doesn't dismiss File 1 as a corrupted save.
+Executing `zs $FILE_PATH` with no flags or switches will simply load the flash RAM file, analyze it for machine byte order and validity, and do any fixes (if necessary) to File 1's checksum and [magic number](newf) to make sure the ROM doesn't dismiss File 1 as corrupted.
 
 This command is useful when simply hex-editing the save file's machine code (instead of using this tool to do the save-editing automatically), as doing so without updating the 16-bit [checksum](check_sum) every time will cause the ROM to dismiss all changes.
 
