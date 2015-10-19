@@ -41,7 +41,7 @@ typedef struct {
     unsigned unused:  9; /* never interpreted in debug screens */
 } non_equip_register_encoding; /* finished game:  0x0012201B */
 ```
-![ROM Crash Debug Screen for Equipment](https://dl.dropboxusercontent.com/u/16494013/n64/drdram/equip-debug.bmp)
+![](https://dl.dropboxusercontent.com/u/16494013/n64/drdram/equip-debug.bmp)
 
 ## Relevant Bits
 file[0x00B8:0x00BB]31..0
