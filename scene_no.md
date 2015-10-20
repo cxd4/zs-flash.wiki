@@ -115,7 +115,7 @@ I have yet to implement this into the save editor, because I have yet to see it 
 | 8C00 | Great Bay Temple          | Z2_SEA               | 102:グレートベイ　の　しんでん
 | B800 | Gyrog                     | Z2_SEA_BS            | 102-B:グレートベイ　の　しんでんーボスー
 | 2600 | Stone Tower Temple        | Z2_INISIE_N          | 103:ロックビル　の　しんでんーおもてー
-| 2A00 | Stone Tower Temple (rev.) | Z2_INISIE_R          | 103-0:ロックビル　の　しんでんーつらー
+| 2A00 | Stone_Tower_Temple_(rev.) | Z2_INISIE_R          | 103-0:ロックビル　の　しんでんーつらー
 | 6600 | Twinmold                  | Z2_INISIE_BS         | 103-B:ロックビル　の　しんでんーボスー
 | C800 | The Moon                  | Z2_SOUGEN            | 104:ソウゲン
 | 4E00 | +--Woodfall construct     | Z2_LAST_DEKU         | 104-0:ラスト　デク　ダンジョン
