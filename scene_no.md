@@ -8,13 +8,13 @@ I have yet to implement this into the save editor, because I have yet to see it 
 ## Observed Values
 </a>
 
-| hex. |    English Description    | Internal Enumeration |  Debugger Selection Name  |
+| hex. |    English Description    |      Identifier      |  Debugger Selection Name  |
 | ----:| ------------------------- | -------------------- | ------------------------- |
 | 1C00 | Prologue                  | SPOT00               | 0:OP デモよう　しんりん
 | C400 | Forest to Termina         | Z2_LOST_WOODS        | 0-0:まよい　の　もり
 | 5400 | Termina Field             | Z2_00KEIKOKU         | 1:タウン　こうがい
 | 4C00 | Bombers' Hideout          | Z2_TENMON_DAI        | 1-0:てんもんかんそくじょ
-| 54A0 | +-- observatory telescope |                      | 1-1:てんもんかんそくじょ　で　ぼうえんきょう
+| 54A0 | +--observatory telescope  |                      | 1-1:てんもんかんそくじょ　で　ぼうえんきょう
 | 8000 | Ikana Graveyard           | Z2_BOTI              | 1-2:イカーナのはかば
 | 6400 | Romani Ranch              | Z2_F01               | 2:ロマニーぼくじょう
 | 3E00 | Milk Road                 | Z2_ROMANYMAE         | 3:ミルクロード
@@ -39,17 +39,17 @@ I have yet to implement this into the save editor, because I have yet to see it 
 | B400 | To Goron Village          | Z2_17SETUGEN         | 17:せつげん　バトル　ーふゆー
 | B600 | To Goron Village (spring) | Z2_17SETUGEN2        | 17-0:せつげん　バトル　ーはるー
 | 8400 | Southern Swamp            | Z2_20SICHITAI        | 20:ぬまち
-| 0C00 | +-- cleared (def. scene)  | Z2_20SICHITAI2       | 20-0:ぬまち　そのご
+| 0C00 | +--cleared (def. scene)   | Z2_20SICHITAI2       | 20-0:ぬまち　そのご
 | A800 | Tourist Information       | Z2_MAP_SHOP          | 20-1:ぬま　の　かんこうあんない
 | 0400 | Magic Hags' Potion Shop   | Z2_WITCH_SHOP        | 20-2:まほうおばば　のくすりや
 | 8600 | Woodfall                  | Z2_21MITURINMAE      | 21:ウッドマウンテン
-| 3010 | +-- Deku Princess' Prison |                      | 21-0:デクひめ　の　ろうや
+| 3010 | +--Deku Princess' Prison  |                      | 21-0:デクひめ　の　ろうや
 | 5000 | Deku Palace               | Z2_22DEKUCITY        | 22:デクナッツ　の　しろ
-| 1460 | +-- beta grotto, entry A  |                      | 22-0:クロスケ　の　あな０
-| 14E0 | +-- beta grotto, entry B  |                      | 22-1:クロスケ　の　あな１
-| 1480 | +-- beta grotto 2, lower  |                      | 22-2:クロスケ　の　あな２
-| 14F0 | +-- beta grotto 2, upper  |                      | 22-3:クロスケ　の　あな３
-| 14C0 | +-- Magic Bean seller     |                      | 22-4:クロスケ　の　あな４
+| 1460 | +--beta grotto, entry A   |                      | 22-0:クロスケ　の　あな０
+| 14E0 | +--beta grotto, entry B   |                      | 22-1:クロスケ　の　あな１
+| 1480 | +--beta grotto 2, lower   |                      | 22-2:クロスケ　の　あな２
+| 14F0 | +--beta grotto 2, upper   |                      | 22-3:クロスケ　の　あな３
+| 14C0 | +--Magic Bean seller      |                      | 22-4:クロスケ　の　あな４
 | 7A00 | Road to Southern Swamp    | Z2_24KEMONOMITI      | 24:けもののみち
 | 4200 | Swamp Shooting Gallery    | Z2_SYATEKI_MORI      | 24-0:もり　の　しゃてきじょう
 | 7600 | Deku King's Chamber       | Z2_DEKU_KING         | 25:デクおう　の　ま
@@ -61,17 +61,17 @@ I have yet to implement this into the save editor, because I have yet to see it 
 | 6A00 | Great Bay Coast (cape)    | Z2_31MISAKI          | 31:みさき
 | 7000 | Pirates' Fortress (entry) | Z2_TORIDE            | 32:かいぞくのとりでまえ
 | 2200 | Pirates' Fortress         | Z2_KAIZOKU           | 32-0:かいぞくのとりで
-| 22A0 | +-- telescope view        |                      | 32-1:かいぞくのとりで　ぼうえんきょう
-| 4000 | +-- Aveil's throne        | Z2_PIRATE            | 32-2:かいぞくのとりでないぶ　０
-| 4010 | +---- aerial surveillance |                      | 32-3:かいぞくのとりでないぶ　１
-| 4020 | +-- to egg A (100 rupees) |                      | 32-4:かいぞくのとりでないぶ　２
-| 4030 | +-- Zora egg A            |                      | 32-5:かいぞくのとりでないぶ　３
-| 4040 | +-- to egg B (oil drums)  |                      | 32-6:かいぞくのとりでないぶ　４
-| 4050 | +-- Zora egg B            |                      | 32-7:かいぞくのとりでないぶ　５
-| 4060 | +-- to egg C (fencing)    |                      | 32-8:かいぞくのとりでないぶ　６
-| 4070 | +-- Zora egg C            |                      | 32-9:かいぞくのとりでないぶ　７
-| 4080 | +-- after telescope view  |                      | 32-10:かいぞくのとりでないぶ　８
-| 4090 | +-- underwater entrance   |                      | 32-11:かいぞくのとりでないぶ　９
+| 22A0 | +--telescope view         |                      | 32-1:かいぞくのとりで　ぼうえんきょう
+| 4000 | +--Aveil's throne         | Z2_PIRATE            | 32-2:かいぞくのとりでないぶ　０
+| 4010 | +----aerial surveillance  |                      | 32-3:かいぞくのとりでないぶ　１
+| 4020 | +--to egg A (100 rupees)  |                      | 32-4:かいぞくのとりでないぶ　２
+| 4030 | +--Zora egg A             |                      | 32-5:かいぞくのとりでないぶ　３
+| 4040 | +--to egg B (oil drums)   |                      | 32-6:かいぞくのとりでないぶ　４
+| 4050 | +--Zora egg B             |                      | 32-7:かいぞくのとりでないぶ　５
+| 4060 | +--to egg C (fencing)     |                      | 32-8:かいぞくのとりでないぶ　６
+| 4070 | +--Zora egg C             |                      | 32-9:かいぞくのとりでないぶ　７
+| 4080 | +--after telescope view   |                      | 32-10:かいぞくのとりでないぶ　８
+| 4090 | +--underwater entrance    |                      | 32-11:かいぞくのとりでないぶ　９
 | 6000 | Zora Hall                 | Z2_33ZORACITY        | 33:ゾーラ　の　ほこら
 | 9250 | Zora Shop                 |                      | 33-0:ゾーラ　の　みせ
 | 9200 | Tijo's and Mikau's Room   | Z2_BANDROOM          | 33-1:ゾーラ　の　ひかえしつ
@@ -81,10 +81,10 @@ I have yet to implement this into the save editor, because I have yet to see it 
 | AC00 | Stone Tower (inversion)   | Z2_F41               | 40-0:てんち　ぎゃくてん
 | A000 | Gates to Ikana            | Z2_IKANAMAE          | 41:イカーナ　への　みち
 | 3400 | Ancient Castle of Ikana   | Z2_CASTLE            | 42:イカーナ　こじょう
-| 3430 | +-- center                |                      | 42-0:イカーナ　の　こじょう　ないぶ
-| A600 | +-- throne room           | Z2_IKNINSIDE         | 42-B:イカーナ　の　こじょう　ボスべや
+| 3430 | +--center                 |                      | 42-0:イカーナ　の　こじょう　ないぶ
+| A600 | +--throne room            | Z2_IKNINSIDE         | 42-B:イカーナ　の　こじょう　ボスべや
 | 2000 | Ikana Canyon              | Z2_IKANA             | 43:イカーナ　けいこく
-| 20E0 | +-- spring water cave     |                      | 43-0:イカーナ　けいこく　どうくつ
+| 20E0 | +--spring water cave      |                      | 43-0:イカーナ　けいこく　どうくつ
 | 9800 | Sakon's Hideout           | Z2_SECOM             | 43-1:セコム　の　いえ
 | A400 | Music Box House           | Z2_MUSICHOUSE        | 43-2:オルゴール　ハウス
 | D200 | East Clock Town           | Z2_TOWN              | 50:クロックタウン　ーひがしー
@@ -118,39 +118,39 @@ I have yet to implement this into the save editor, because I have yet to see it 
 | 2A00 | Stone Tower Temple (rev.) | Z2_INISIE_R          | 103-0:ロックビル　の　しんでんーつらー
 | 6600 | Twinmold                  | Z2_INISIE_BS         | 103-B:ロックビル　の　しんでんーボスー
 | C800 | The Moon                  | Z2_SOUGEN            | 104:ソウゲン
-| 4E00 | +-- Woodfall construct    | Z2_LAST_DEKU         | 104-0:ラスト　デク　ダンジョン
-| 7800 | +-- Snowhead construct    | Z2_LAST_GORON        | 104-1:ラスト　ゴロン　ダンジョン
-| 8800 | +-- Great Bay construct   | Z2_LAST_ZORA         | 104-2:ラスト　ゾーラ　ダンジョン
-| C600 | +-- Stone Tower construct | Z2_LAST_LINK         | 104-3:ラスト　リンク　ダンジョン
-| 0200 | +-- reality construct     | Z2_LAST_BS           | 104-B:ラストダンジョンーボスー
+| 4E00 | +--Woodfall construct     | Z2_LAST_DEKU         | 104-0:ラスト　デク　ダンジョン
+| 7800 | +--Snowhead construct     | Z2_LAST_GORON        | 104-1:ラスト　ゴロン　ダンジョン
+| 8800 | +--Great Bay construct    | Z2_LAST_ZORA         | 104-2:ラスト　ゾーラ　ダンジョン
+| C600 | +--Stone Tower construct  | Z2_LAST_LINK         | 104-3:ラスト　リンク　ダンジョン
+| 0200 | +--reality construct      | Z2_LAST_BS           | 104-B:ラストダンジョンーボスー
 | 9E00 | Deku Shrine               | Z2_DANPEI            | 119:デクナッツ　の　ほこら
 | BA00 | Secret Shrine             | Z2_RANDOM            | 121:ひみつ　の　ほこら
 | 2E00 | Opening into Termina      | Z2_OPENINGDAN        | 122:オープニング　ダンジョン
 | CC00 | Spirit Realm of the Gods  | Z2_KYOJINNOMA        | 123:きょじん　の　ま
 | 3600 | Deku Playground           | Z2_DEKUTES           | 126:デクナッツ　ミニゲーム
 | 4600 | Fairy's Fountain          | Z2_YOUSEI_IZUMI      | 127-0:ようせい　の　いずみ　０
-| 4610 | +-- at Woodfall           |                      | 127-1:ようせい　の　いずみ　１
-| 4620 | +-- at Snowhead           |                      | 127-2:ようせい　の　いずみ　２
-| 4630 | +-- at Great Bay          |                      | 127-3:ようせい　の　いずみ　３
-| 4640 | +-- at Ikana Canyon       |                      | 127-4:ようせい　の　いずみ　４
+| 4610 | +--at Woodfall            |                      | 127-1:ようせい　の　いずみ　１
+| 4620 | +--at Snowhead            |                      | 127-2:ようせい　の　いずみ　２
+| 4630 | +--at Great Bay           |                      | 127-3:ようせい　の　いずみ　３
+| 4640 | +--at Ikana Canyon        |                      | 127-4:ようせい　の　いずみ　４
 | 4800 | Swamp Spider House        | Z2_KINSTA1           | 128:ぬま　の　くもやかた
 | 4A00 | Oceanic Spider House      | Z2_KINDAN2           | 129:うみ　の　くもやかた
 | 5A00 | Beneath the Graveyard     | Z2_DANPEI2TEST       | 130:はか　の　したーダンペイー
 | 9000 | Beneath the Well          | Z2_REDEAD            | 131:いど　の　した
 | 9C00 | Ghost Hut                 | Z2_TOUGITES          | 132:ゆうれいごや
 | 0A00 | Beneath the Graveyard     | Z2_HAKASHITA         | 133-0:はか　の　した０
-| 0A10 | +-- (get Song of Storms)  |                      | 133-1:はか　の　した１
+| 0A10 | +--(get Song of Storms)   |                      | 133-1:はか　の　した１
 | 1400 | Underground Hole (third)  | KAKUSIANA            | 134-0:かくしあな　０
-| 1410 | +-- first gossip stone    |                      | 134-1:かくしあな　１
-| 1420 | +-- fourth gossip stone   |                      | 134-2:かくしあな　２
-| 1430 | +-- second gossip stone   |                      | 134-3:かくしあな　３
-| 1440 | +-- common treasure chest |                      | 134-4:かくしあな　４
-| 1450 | +-- Hot Spring Water      |                      | 134-5:かくしあな５
-| 1470 | +-- two Dodongos H.P.     |                      | 134-7:かくしあな　７
-| 1490 | +-- Deku storage H.P.     |                      | 134-9:かくしあな　９
-| 14A0 | +-- cows and empty grass  |                      | 134-10:かくしあな　１０
-| 14B0 | +-- Deku baba H.P.        |                      | 134-11:かくしあな　１１
-| 14D0 | +-- pea hat battle H.P.   |                      | 134-13:かくしあな　１３
+| 1410 | +--first gossip stone     |                      | 134-1:かくしあな　１
+| 1420 | +--fourth gossip stone    |                      | 134-2:かくしあな　２
+| 1430 | +--second gossip stone    |                      | 134-3:かくしあな　３
+| 1440 | +--common treasure chest  |                      | 134-4:かくしあな　４
+| 1450 | +--Hot Spring Water       |                      | 134-5:かくしあな５
+| 1470 | +--two Dodongos H.P.      |                      | 134-7:かくしあな　７
+| 1490 | +--Deku storage H.P.      |                      | 134-9:かくしあな　９
+| 14A0 | +--cows and empty grass   |                      | 134-10:かくしあな　１０
+| 14B0 | +--Deku baba H.P.         |                      | 134-11:かくしあな　１１
+| 14D0 | +--pea hat battle H.P.    |                      | 134-13:かくしあな　１３
 | 1000 | Test Scene                | TEST01               | _none (might have one in OOT)_
 
 There is also an [alternative version of this table](https://dl.dropboxusercontent.com/u/16494013/n64/drdram/mmscenes.xhtml) which arranges these scene spots by resource offset and not the order seen in the ROM debugger.
