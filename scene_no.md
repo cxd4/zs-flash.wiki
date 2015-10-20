@@ -8,7 +8,7 @@ I have yet to implement this into the save editor, because I have yet to see it 
 ## Observed Values
 </a>
 
-| hex. |    English_Translation    |      Identifier      |  Debugger Selection Name  |
+| hex. |    English_Translation    |      Identifier      |  Debugger_Selection_Name  |
 | ----:| ------------------------- | -------------------- | ------------------------- |
 | 1C00 | Prologue                  | SPOT00               | 0:OP デモよう　しんりん
 | C400 | Forest to Termina         | Z2_LOST_WOODS        | 0-0:まよい　の　もり
