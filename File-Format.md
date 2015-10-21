@@ -86,7 +86,7 @@ Basically, all 16 of these sections have the exact same type of data (except for
 | 004A | 004B |  15..0 |[[scene_data_ID]]
 | 004C | 005B | 127..0 |[[register_item]]
 | 005C | 006B | 127..0 |[[register_item_pt]]
-| 006C | 006D |  15..0 |[[equip_item]]
+| 006C | 006D |  15..0 |[[equip_item]]            | -E   | sword and shield
 | 006E | 006F
 | 0070 | 0087 |        |[[item_register]] (items) | -I   | item subscreen table
 | 0088 | 009F |        |[[item_register]] (masks) | -I   | mask collection
