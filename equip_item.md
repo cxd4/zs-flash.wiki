@@ -20,13 +20,13 @@ Even for the uninitiated, hexadecimal is the most convenient numeric base for in
 
 Here is a table of tested results inputted for `equip_item & 0x000F`:
 
-| X | stable result
-| - | -------------
-| 0 | no sword
-| 1 | Kokiri Sword
-| 2 | Razor Sword
-| 3 | Gilded Sword
-| 4 | _折れた巨人のナイフ_
+|  x | stable result
+| --:| -------------
+|  0 | no sword
+|  1 | Kokiri Sword
+|  2 | Razor Sword
+|  3 | Gilded Sword
+|  4 | _折れた巨人のナイフ_
 
 The Razor Sword can be given infinite strikes without expiry by hacking [[long_sword_hp]].
 
@@ -37,12 +37,12 @@ Before said modern ROM versions, the sword's icon used to come with this descrip
 
 Here is a table of tested results inputted for `(equip_item & 0x00F0) >> 4`:
 
-| X | stable result
-| - | -------------
-| 0 | no sword
-| 1 | Hero's Shield
-| 2 | Mirror Shield
-| 3 | _removed_
+|  x | stable result
+| --:| -------------
+|  0 | no sword
+|  1 | Hero's Shield
+|  2 | Mirror Shield
+|  3 | _removed_
 
 The debug ROM's inventory debugger does provide a user interface for setting the shield ID up to 3, but there is no model for showing any shield in Link's geometry for this value.  The icon texture was that of the infamous "moon-and-star" Mirror Shield from the game's predecessor, but this image, too, was removed as a beta artifact after the Japanese, pre-USA releases.  It may have formerly been an unused placeholder for when there were three shields instead of two (possibly including the Deku Shield).
 
