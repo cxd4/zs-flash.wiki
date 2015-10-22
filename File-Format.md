@@ -50,7 +50,7 @@ Basically, all 16 of these sections have the exact same type of data (except for
 | ---- | ---- | ------:| ------------------------ | ---- | ----------------------
 | 0000 | 0003 |  31..0 |[[scene_no]]              |      |
 | 0004 | 0004 |   7..0 |[[player_mask]]           | -m   | currently worn mask
-| 0005 | 0005 |   7..0 |[[opening_flag]]
+| 0005 | 0005 |   7..0 |[[opening_flag]]          | -C   | Begin in Clock Town.
 | 0006 | 0006
 | 0007 | 0007 |   7..0 |[[link_age]]
 | 0008 | 000B |  31..0 |[[day_time]]
