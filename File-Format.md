@@ -84,7 +84,7 @@ Basically, all 16 of these sections have the exact same type of data (except for
 | 0048 | 0048 |   7..0 |[[last_warp_point]]
 | 0049
 | 004A | 004B |  15..0 |[[scene_data_ID]]
-| 004C | 005B | 127..0 |[[register_item]]         | -e   | C- and B-button icons
+| 004C | 005B | 127..0 |[[register_item]]         | -e   | C and B icon actions
 | 005C | 006B | 127..0 |[[register_item_pt]]
 | 006C | 006D |  15..0 |[[equip_item]]            | -E   | sword and shield
 | 006E | 006F
