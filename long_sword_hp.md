@@ -16,6 +16,15 @@ This probably is a remnant of the SRAM save file format for _The Legend of Zelda
 
 It has not yet been confirmed whether this is a 16-bit signed or unsigned integer.
 
+The game seems to maintain this value through something like the loop below:
+```c
+if (long_sword_hp != 0) {
+    long_sword_hp -= 1;
+    if (long_sword_hp == 0)
+        break_Razor_Sword_into_Kokiri_Sword();
+```
+Therefore, in effect, it seems that simply writing 0 with this save editor gives Link an immortal Razor Sword which never breaks, if this algorithm has been estimated correctly enough.
+
 ## Relevant Bits
 file[0x003C:0x003D]15..0
 
