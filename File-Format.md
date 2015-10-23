@@ -65,7 +65,7 @@ Basically, all 16 of these sections have the exact same type of data (except for
 | 0022 | 0022 |   7..0 |[[bell_flag]]             | -F   | traveling with Tatl
 | 0023 | 0023
 | 0024 | 0029 |  47..0 |[[newf]]
-| 002A | 002B |  15..0 |[[savect]]
+| 002A | 002B |  15..0 |[[savect]]                |      | number of file saves
 | 002C | 0033 |  63..0 |[[player_name]]           | -N   | Link's name
 | 0034 | 0035 |  15..0 |[[max_life]]              | -L   | current life energy
 | 0036 | 0037 |  15..0 |[[now_life]]              | -L   | life energy limit
