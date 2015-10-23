@@ -7,11 +7,11 @@
 
 ## Example Inputs
 ```
-zs $filepath -M 0 0 # Empty magic meter.
-zs $filepath -M 0 1 # Have one magic point.
-zs $filepath -M 0 48 # Have max. magic points to fill the basic meter.
-zs $filepath -M 0 96 # Have max. magic points to fill the doubled meter.
-zs $filepath -M 0 127 # Cause the game to loop filling indefinitely.
+zs $filepath -M 1 0 # Empty magic meter.
+zs $filepath -M 1 1 # Have one magic point.
+zs $filepath -M 1 48 # Have max. magic points to fill the basic meter.
+zs $filepath -M 1 96 # Have max. magic points to fill the doubled meter.
+zs $filepath -M 1 127 # Cause the game to loop filling indefinitely.
 ```
 
 ## Notes
