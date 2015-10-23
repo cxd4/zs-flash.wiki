@@ -18,7 +18,7 @@ zs $filepath -M 1 127 # Cause the game to loop filling indefinitely.
 
 A negative value would seem to have the same effect as just 0.
 
-If more magic points than the maximum limit is registered, drinking Chateau Romani for infinite magic power does not clamp the value.  It remains stretched outside the width of the magic meter, only blue.
+If more magic points than the maximum limit is registered, drinking Chateau Romani for infinite magic power does not clamp the value.  It remains stretched, permanently, outside the width of the magic meter, only blue.
 
 ## Relevant Bits
 file[0x0039]7..0
