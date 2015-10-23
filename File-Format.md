@@ -67,10 +67,10 @@ Basically, all 16 of these sections have the exact same type of data (except for
 | 0024 | 0029 |  47..0 |[[newf]]
 | 002A | 002B |  15..0 |[[savect]]
 | 002C | 0033 |  63..0 |[[player_name]]           | -N   | Link's name
-| 0034 | 0035 |  15..0 |[[max_life]]
-| 0036 | 0037 |  15..0 |[[now_life]]
-| 0038 | 0038 |   7..0 |[[magic_max]]
-| 0039 | 0039 |   7..0 |[[magic_now]]
+| 0034 | 0035 |  15..0 |[[max_life]]              | -L   | current life energy
+| 0036 | 0037 |  15..0 |[[now_life]]              | -L   | life energy limit
+| 0038 | 0038 |   7..0 |[[magic_max]]             | -M   | current magic power
+| 0039 | 0039 |   7..0 |[[magic_now]]             | -M   | magic power limit
 | 003A | 003B |  15..0 |[[lupy_count]]            | -r   | Link's rupees
 | 003C | 003D |  15..0 |[[long_sword_hp]]         | -R   | Razor Sword hits left
 | 003E | 003F |  15..0 |[[navi_timer]]
