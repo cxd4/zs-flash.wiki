@@ -1,13 +1,19 @@
 ## Significance
-`equip_item` is the game code's identifier for Link's current sword and shield.
+`register_item` is the game code's identifier for Link's current sword and shield.
 
 ## Syntax
 * `zs $filepath -e (unsigned int)` -- Prints the current value from the file data.
 * `zs $filepath -e (unsigned int) (uint8_t)` -- Interprets the extra string parameter as an unsigned hexadecimal and stores the resulting integer to the relevant bits as dictated by the preceding memory offset (0 <= x <= 15), if said integer falls within the range of values representable by a zero-extended byte in MIPS (0x00 <= x <= 0xFF).
 
 ## Example Inputs
+```shell
+zs $FILEPATH -e 3 39 # maps Bunny Hood to C-right
+zs $FILEPATH -e 3 0x39 # same as above
+zs $FILEPATH -e 0 49 # maps Giant's Mask to B button
+zs $FILEPATH -e 1 4F # maps Gilded Sword to C-left
+```
 
-to do
+Remember that many of these source byte values will only work assuming a modern release of the ROM as opposed to the older beta system of enumerating the object IDs as in the pre-GC Japanese releases.  See the tables at the [[item_register]] page for details.
 
 ## Notes
 
