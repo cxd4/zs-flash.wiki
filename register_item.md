@@ -35,10 +35,12 @@ The offset, an `unsigned int` between 0x0 to 0xF, is which C- or B-button action
 |      9 |
 |      A |
 |      B |
-|      C |
+|      C | B-button (Deku flight?)
 |      D |
 |      E |
 |      F | ... to do
+
+Most of the offsets into the vector have no confirmed purpose (yet?).
 
 ## Relevant Bits
 file[0x004C:0x005B]127..0
