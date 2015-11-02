@@ -1,5 +1,5 @@
 ## Significance
-`register_item` is the game code's identifier for Link's current sword and shield.
+`register_item` is the game code's identifier for Link's equipment mappings.
 
 ## Syntax
 * `zs $filepath -e (unsigned int)` -- Prints the current value from the file data.
