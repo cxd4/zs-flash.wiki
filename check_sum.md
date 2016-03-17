@@ -3,7 +3,6 @@
 
 ## Syntax
 * `zs $filepath` -- Loads the flash memory data file `$filepath`, fills in the [[magic number|newf]] and new checksum for File 1 and exits.
-* `zs $filepath -1 (unsigned int)` -- Same as above but interprets the extra string parameter as a whole number between 0 to 15 (any base) to update the corresponding section of flash memory for data validity (the magic number and checksum).
 * There is no command-line flag or switch specifically for writing to `check_sum`, as there is no reason for a user to write anything other than the correct checksum to it so that the game will accept the data.
 
 ## Tested Inputs
