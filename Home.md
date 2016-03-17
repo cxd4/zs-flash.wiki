@@ -58,7 +58,7 @@ zs %SAVE_FILE% -ZeldaTimeRate -3 -NameFile1 0x0103030701030307
 ```
 Either variant behaves and performs equally, but only the single-letter version is documented throughout this wiki so as not to confuse people into thinking whole words are required.
 
-**Note:**  It does not have to be "ZeldaTimeRate" instead of Z.  The only thing that matters is that begins with a capital letter `Z`.  Whatever English expansion of the letter seems most memorable is left up to the user.
+**Note:**  It does not have to be "ZeldaTimeRate" instead of Z.  The only thing that matters is just that it begins with a capital letter `Z`.  Whatever English expansion of the letter seems most memorable is up to the user.
 
 ### Option 4:  Write comments.
 
@@ -66,7 +66,7 @@ A slightly riskier alternative to the above option is to try this:
 ```batch
 zs %SAVE_FILE% -Z -3 "Freezes time." -N 0x0103030701030307 "File 1:  13371337"
 ```
-This method works because the command-line flags are variadic and do not expect an exact, fixed number of parameters passed to them.  (`-Z -3 lol lolol` has the same effect as just `-Z 3`.)  This can backfire because most of the game data edit commands are, themselves, variadic in syntax and can operate differently based on how few (or how many) parameters are supplied (e.g., `-Z` instead of `-Z 3`), but that is another lesson.
+This method works because the command-line flags are variadic and do not expect an exact, fixed number of parameters passed to them.  (`-Z -3 lol lolol` has the same effect as just `-Z 3`.)  This can backfire because most of the game data edit commands are, themselves, variadic in syntax and can operate differently based on how few (or how many) parameters are supplied (e.g., `-Z` instead of `-Z 3`), but that is another topic.
 
 Better yet for Windows-only users may be to use `REM` for line remarks.
 ```batch
@@ -74,7 +74,7 @@ zs %SAVE_FILE% -Z -3
 REM Freezes time.
 
 zs %SAVE_FILE% -N 0x0103030701030307
-REM Change's Link's name in File 1 to "13371337".
+REM Changes Link's name in File 1 to "13371337".
 ```
 
 ### Option 5:  Drop the C-style hexadecimal prefix `0x`.
