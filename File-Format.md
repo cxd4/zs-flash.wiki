@@ -13,16 +13,14 @@ After the game's publication by Nintendo of Japan, the introduction of saving wi
 8.  `0x01C000:0x01FFFF` -- global settings backup copy
 
 ### Sectional Allocation (USA and PAL releases)
-1.  `0x000000:0x001FFF` -- File 1
-2.  `0x002000:0x003FFF` -- File 1 backup copy
-3.  `0x004000:0x005FFF` -- File 2
-4.  `0x006000:0x007FFF` -- File 2 backup copy
-5.  `0x008000:0x00BFFF` -- File 1 owl buffer (+ 0x2000 for Pictograph Box color buffer)
-6.  `0x00C000:0x00FFFF` -- File 1 owl backup (+ 0x2000 for Pictograph Box color buffer)
-7.  `0x010000:0x013FFF` -- File 2 owl buffer (+ 0x2000 for Pictograph Box color buffer)
-8.  `0x014000:0x017FFF` -- File 2 owl backup (+ 0x2000 for Pictograph Box color buffer)
-9.  `0x018000:0x01BFFF` -- 128-byte global settings
-10.  `0x01C000:0x01FFFF` -- reserved
+1.  `0x000000:0x003FFF` -- File 1 (truncated to 8 KiB + backup 8 KiB)
+2.  `0x004000:0x007FFF` -- File 2 (truncated to 8 KiB + backup 8 KiB)
+3.  `0x008000:0x00BFFF` -- File 1 owl buffer (+ 0x2000 for Pictograph Box color buffer)
+4.  `0x00C000:0x00FFFF` -- File 1 owl backup (+ 0x2000 for Pictograph Box color buffer)
+5.  `0x010000:0x013FFF` -- File 2 owl buffer (+ 0x2000 for Pictograph Box color buffer)
+6.  `0x014000:0x017FFF` -- File 2 owl backup (+ 0x2000 for Pictograph Box color buffer)
+7.  `0x018000:0x01BFFF` -- 128-byte global settings
+8.  `0x01C000:0x01FFFF` -- reserved
 
 There is no direct way to prove whether the save file is "meant" to be loaded on the Japanese or non-Japanese ROM versions, as it seems quite possible to keep the saved data maintained in a way that either version will accept it as valid.  However, most people only care to edit saved data for File 1, so that is the default data pointer assumed when the edit utility starts up--though this can be changed by the user on a low level to point to any of the other 15 sections.
 
@@ -97,5 +95,5 @@ Basically, all 16 of these sections have the exact same type of data (except for
 | 1006 | 1007 |  15..0 |[[horse_z]]
 | 1008 | 1009 |  15..0 |[[horse_a]]
 | 100A | 100B |  15..0 |[[check_sum]] (normal)
-| 10E0 | 3C9F |        |[[Pictograph_Box]], 160x112 5-bpp
-| 3CA0 | 3FFF |        |
+| 10E0 | 3C9F |        |[[Pictograph_Box]]        |      | 160x112 5-bpp
+| 3CA0 | 3FFF |        | reserved
