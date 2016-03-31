@@ -94,6 +94,6 @@ Basically, all 16 of these sections have the exact same type of data (except for
 | 1004 | 1005 |  15..0 |[[horse_y]]
 | 1006 | 1007 |  15..0 |[[horse_z]]
 | 1008 | 1009 |  15..0 |[[horse_a]]
-| 100A | 100B |  15..0 |[[check_sum]] (normal)
+| 100A | 100B |  15..0 |[[check_sum]] (USA, PAL)
 | 10E0 | 3C9F |        |[[Pictograph_Box]]        | -+   | 160x112 pixel map
 | 3CA0 | 3FFF |        | reserved
