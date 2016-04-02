@@ -9,6 +9,8 @@
 
 Only the up-to-date checksum is the correct value for game file sections in flash memory.  Anything else causes the game to dismiss the memory section as an empty, unused file in the File Select screen, unless the corresponding [[backup copy|File-Format]] of the section is found to be valid and copied back into the original, corrupt section.
 
+The editor is designed to make the save file bi-compatible with both Japanese and non-Japanese ROMs.
+
 ## Notes
 
 The algorithm for computing the checksum is simple addition.  Because the final checksum storage is only 16 bits wide in front of over 4096 bytes of data (`4096 * 0xFF > 0xFFFF`), it is plausible that the correct result will be based on wraparound from unsigned overflow.
@@ -21,15 +23,17 @@ The following is a C99 function representing the checksum algorithm for a USA RO
 uint16_t check_sum(unsigned int section) {
     uint8_t * file;
     uint16_t sum = 0x0000;
+    int is_owl_save;
 
     file = &flash_RAM[section << 13];
-    for (unsigned int i = 0x0000; i < 0x100A; i++)
+    is_owl_save = (file[0x0023] != 0x00) ? 1 : 0;
+    for (unsigned int i = 0x0000; i < 0x2000 << is_owl_save; i++)
         sum += file[i];
     return sum;
 }
 ```
 
-Note that in the case of Japanese ROM versions, for which owl statues could not save data, the loop goes on until actually 0x138E, since that is where the sum is stored in that case.
+Note that in the case of non-Japanese ROM versions, the full 16-KiB storage is needed for a single game file.  In this case, the checksum is an accumulation of all bytes until `&file[0x4000]`, not `&file[0x2000]`.
 
 ## Relevant Bits
 file[0x100A:0x100B]15..0  
