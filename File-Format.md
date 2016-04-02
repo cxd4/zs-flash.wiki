@@ -1,4 +1,4 @@
-The data chip used to store game data for _The Legend of Zelda:  Majora's Mask_ is Nintendo 64 flash memory--128 * 1024 bytes of save data.  The full data for a single "section" is 16384 bytes (when not packed down to regular "Song of Time" saves), although less than 4096 bytes have any known purpose.
+The data chip used to store game data for _The Legend of Zelda:  Majora's Mask_ is Nintendo 64 flash memory--128 * 1024 bytes of save data.  The full data for a single "section" is 16384 bytes (when not packed down to "Song of Time" saves), although less than 4096 bytes have any known purpose.
 
 After the game's publication by Nintendo of Japan, the introduction of saving without the Ocarina of Time--by means of checking active owl statues--has constituted a reallocation of which sections are which.  First, those differences will be outlined here.
 
