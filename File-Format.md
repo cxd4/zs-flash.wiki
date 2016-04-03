@@ -22,7 +22,7 @@ After the game's publication by Nintendo of Japan, the introduction of saving wi
 7.  `0x018000:0x01BFFF` -- 128-byte global settings
 8.  `0x01C000:0x01FFFF` -- reserved
 
-There is no direct way to prove whether the save file is "meant" to be loaded on the Japanese or non-Japanese ROM versions, as it seems quite possible to keep the saved data maintained in a way that either version will accept it as valid.  However, most people only care to edit saved data for File 1, so that is the default data pointer assumed when the edit utility starts up--though this can be changed by the user on a low level to point to any of the other 15 sections.
+There is no direct way to prove whether the save file is "meant" to be loaded on the Japanese or non-Japanese ROM versions, as it seems quite possible to keep the saved data maintained in a way that either version will accept it as valid.  However, most people only care to edit saved data for File 1, so that is the default data pointer assumed when the edit utility starts up--though this can be changed by the user on a low level to point to any of the other sections.
 
 <a name="format-table">
 ### Data Structure in each 16384-Byte Section ###
