@@ -94,4 +94,4 @@ There is no direct way to prove whether the save file is "meant" to be loaded on
 | 1008 | 1009 |  15..0 |[[horse_a]]
 | 100A | 100B |  15..0 |[[check_sum]] (USA, PAL)
 | 10E0 | 3C9F |        |[[Pictograph_Box]]        | -+   | 160x112 pixel map
-| 3FC0 | 3FFF |        | reserved                 |      | after 160x120 * 8/5
+| 1370 | 3F4F |        | Pictograph Box (JAP)     |      |
