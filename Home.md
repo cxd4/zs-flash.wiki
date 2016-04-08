@@ -8,7 +8,7 @@ ZS.EXE "C:\Nemu64\Save\ZELDA MAJORA'S MASK.fla" -Z -3 -N 0x0103030701030307
 ```
 Here, the syntax is self-explanatory.
 * The file system locator (e.g., "C:\Program Files\...") for where the flash memory is stored is **always** the first parameter to `zs`.  Without a valid file path, nothing can work.
-* Any number of optional flags may follow.  The `-Z 3` freezes time in Termina.
+* Any number of optional flags may follow.  The `-Z -3` freezes time in Termina.
 * A second option, `-N 0x0103030701030307`, changes Link's name to "13371337".
 
 First, there are a number of helpful methods to simplify this command to the human mind.
@@ -66,7 +66,7 @@ A slightly riskier alternative to the above option is to try this:
 ```batch
 zs %SAVE_FILE% -Z -3 "Freezes time." -N 0x0103030701030307 "File 1:  13371337"
 ```
-This method works because the command-line flags are variadic and do not expect an exact, fixed number of parameters passed to them.  (`-Z -3 lol lolol` has the same effect as just `-Z 3`.)  This can backfire because most of the game data edit commands are, themselves, variadic in syntax and can operate differently based on how few (or how many) parameters are supplied (e.g., `-Z` instead of `-Z 3`), but that is another topic.
+This method works because the command-line flags are variadic and do not expect an exact, fixed number of parameters passed to them.  (`-Z -3 lol lolol` has the same effect as just `-Z -3`.)  This can backfire because most of the game data edit commands are, themselves, variadic in syntax and can operate differently based on how few (or how many) parameters are supplied (e.g., `-Z` instead of `-Z -3`), but that is another topic.
 
 Better yet for Windows-only users may be to use `REM` for line remarks.
 ```batch
