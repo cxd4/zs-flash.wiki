@@ -22,7 +22,7 @@ After the game's publication by Nintendo of Japan, the introduction of saving wi
 7.  `0x018000:0x01BFFF` -- 128-byte global settings
 8.  `0x01C000:0x01FFFF` -- reserved
 
-There is no direct way to prove whether the save file is "meant" to be loaded on the Japanese or non-Japanese ROM versions, as it seems quite possible to keep the saved data maintained in a way that either version will accept it as valid.  However, most people only care to edit saved data for File 1, so that is the default data pointer assumed when the edit utility starts up--though this can be changed by the user on a low level to point to any of the other sections.
+Despite the fact that the game erases most data when saving with the Song of Time, almost all of the below file contents can be set for game files not saved using an owl statue.  (Notable exceptions are the [[day number|totalday]] and [[exact time of day|zelda_time]].)  Anything else like [[inventory counts|item_count]] and the [[Pictograph Box picture frame buffer|Pictograph_Box]] can freely be stored by this utility independent of owl statues.
 
 <a name="format-table">
 ### Data Structure in each 16384-Byte Section ###
@@ -37,7 +37,7 @@ There is no direct way to prove whether the save file is "meant" to be loaded on
 | 0007 | 0007 |   7..0 |[[link_age]]
 | 0008 | 000B |  31..0 |[[day_time]]
 | 000C | 000D |  15..0 |[[zelda_time]]            | -z   | current time of day
-| 000E | 000F |  15..0 | unnamed? (JAP unused)
+| 000E | 000F |  15..0 |[[owl_area]]              | --   | owl statue location
 | 0010 | 0013 |  31..0 |[[asahiru_fg]]
 | 0014 | 0017 |  31..0 |[[change_zelda_time]]     | -Z   | vector speed of time
 | 0018 | 001B |  31..0 |[[totalday]]              | -D   | day number
@@ -45,7 +45,7 @@ There is no direct way to prove whether the save file is "meant" to be loaded on
 | 0020 | 0020 |   7..0 |[[player_character]]      | -p   | active transformation
 | 0021 | 0021 |   7..0 |[[spring_flag]]
 | 0022 | 0022 |   7..0 |[[bell_flag]]             | -F   | traveling with Tatl
-| 0023 | 0023
+| 0023 | 0023 |   7..0 | owl_flag?                |      | (See `owl_area`.)
 | 0024 | 0029 |  47..0 |[[newf]]
 | 002A | 002B |  15..0 |[[savect]]                |      | number of file saves
 | 002C | 0033 |  63..0 |[[player_name]]           | -N   | Link's name
