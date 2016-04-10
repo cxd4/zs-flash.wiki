@@ -8,13 +8,13 @@ I have yet to implement this into the save editor, because I have yet to see it 
 ## Observed Values
 </a>
 
-| hex. |    English_Translation    |      Identifier      |  Debugger_Selection_Name  |
+| hex. |    English Translation    |      Identifier      |  Debugger Selection Name  |
 | ----:| ------------------------- | -------------------- | ------------------------- |
 | 1C00 | Prologue                  |`SPOT00              `| 0:OP デモよう　しんりん
 | C400 | Forest to Termina         |`Z2_LOST_WOODS       `| 0-0:まよい　の　もり
 | 5400 | Termina Field             |`Z2_00KEIKOKU        `| 1:タウン　こうがい
 | 4C00 | Bombers' Hideout          |`Z2_TENMON_DAI       `| 1-0:てんもんかんそくじょ
-| 54A0 | +--observatory_telescope  |                      | 1-1:てんもんかんそくじょ　で　ぼうえんきょう
+| 54A0 | +--observatory_telescope  |                      |`1-1:てんもんかんそくじょ　で　ぼうえんきょう`
 | 8000 | Ikana Graveyard           |`Z2_BOTI             `| 1-2:イカーナのはかば
 | 6400 | Romani Ranch              |`Z2_F01              `| 2:ロマニーぼくじょう
 | 3E00 | Milk Road                 |`Z2_ROMANYMAE        `| 3:ミルクロード
@@ -109,7 +109,7 @@ I have yet to implement this into the save editor, because I have yet to see it 
 | 0E10 | Curiosity Shop (back way) |                      | 55-0:マニや　の　うらぐち
 | 0E20 | Curiosity Shop (peephole) |                      | 55-1:マニや　の　のぞきあな
 | 3000 | Woodfall Temple           |`Z2_MITURIN          `| 100:ウッドマウンテン　の　しんでん
-| 3800 | Odolwa                    |`Z2_MITURIN_BS       `| 100-B:ウッドマウンテン　の　しんでんーボスー
+| 3800 | Odolwa                    |`Z2_MITURIN_BS       `|`100-B:ウッドマウンテン　の　しんでんーボスー`
 | 3C00 | Snowhead Temple           |`Z2_HAKUGIN          `| 101:スノーヘッド　の　しんでん
 | 8200 | Goht                      |`Z2_HAKUGIN_BS       `| 101-B:スノーヘッド　の　しんでんーボスー
 | 8C00 | Great Bay Temple          |`Z2_SEA              `| 102:グレートベイ　の　しんでん
