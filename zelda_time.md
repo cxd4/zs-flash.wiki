@@ -25,7 +25,7 @@ zs $filepath -z 0x5555 # 07:59:59.560546875 AM (set for new/blank files)
 ```
 
 ## Notes
-This has not yet been found to have an effect on the loaded game save file, unless it was saved by means of an owl statue.  Ordinary saving via the Song of Time will likely just ignore whatever value this field was set to, making this portion of the save editor probably useless outside of owl saves.  (It does however mine out the GameShark cheat code variation of this save data field, which of course can easily be applied during game play.)
+This has not yet been found to have an effect on the loaded game save file, [[unless it was saved by means of an owl statue|owl_area]].  To do so will also require targeting a different save file section, using `"-@ 2"` or `"-@ 4"` to write to the owl statue save files for File 1 and File 2, correspondingly.  Ordinary saving via the Song of Time will likely just ignore whatever value this field was set to, making this portion of the save editor probably useless outside of owl saves.  (It does however mine out the GameShark cheat code variation of this save data field, which of course can easily be applied during game play.)  All of this applies to changing the [[current day number|total day]] as well.
 
 The most precise interval for whole-number hours seems to be 0x2000 (3 hours).
 
