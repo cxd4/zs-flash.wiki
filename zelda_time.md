@@ -31,7 +31,7 @@ The most precise interval for whole-number hours seems to be 0x2000 (3 hours).
 
 The most precise interval for whole-number minutes seems to be 0x0800 (45 minutes).
 
-The most precise interval for whole-number seconds seems to be 0x0200 (675 seconds).  (0200_16 is 512 decimal, which is a perfect power of 2 and has no other factors other than 1 and 512 itself.  Therefore, 675 seconds is the smallest interval you can increment the time by without having partial seconds.)
+The most precise interval for whole-number seconds seems to be 0x0200 (675 seconds).
 
 Apparently, the basic unit seems to be 675/512 = 1 + 163/512 = +1.318359375 seconds.
 
