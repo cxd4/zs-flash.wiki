@@ -9,7 +9,7 @@
 
 Set to where in the world of Termina Link resumes game play, when an owl-statue-saved game file is loaded.  There are only ten usable owl statues, so only the ten input values in the following table (looking at the "in" column for the 4-digit input) can guarantee expected results.
 
-|  in  | spot | Owl Statue Location
+|  in  |[[scene_no]]| Owl Statue Location
 | ---- | ---- | -------------------
 | 0000 | 68B0 | Great Bay Coast
 | 0001 | 6A60 | Zora Cape
