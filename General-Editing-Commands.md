@@ -12,7 +12,7 @@ This command is useful when simply hex-editing the save file's machine code (ins
 
 ### Selection of the Current File
 
-`zs $PATH "-@" (unsigned int)` will redirect the program's cursor into the flash save file, to the game file specified by octal number (base 8 only) `unsigned int`.  The default is page 0 of the flash RAM, which is File 1 on all versions.  `"-@" 2` will redirect to `&flash_RAM[2 * FILE_SIZE]`, which is File 2 on all versions.  Most other pages (e.g., `"-@" 1`) vary in purpose between the Japanese and non-Japanese ROM versions, so only 0 and 2 are really necessary to know.
+`zs $PATH "-@" (unsigned int)` will redirect the program's cursor into the flash save file, to the game file specified by an octal digit, `unsigned int`.  The default is page 0 of the flash RAM, which is File 1 on all versions.  `"-@" 1` will redirect to `&flash_RAM[1 * FILE_SIZE]`, which is File 2 on all versions.  Most other pages (e.g., `"-@" 2`) vary in purpose between the Japanese and non-Japanese ROM versions, so only 0 and 1 are really necessary to know.  The maximum is 7.
 
 ### Erase
 * `zs $PATH "-&"` will raise a run-time prompt asking whether to erase the file.
