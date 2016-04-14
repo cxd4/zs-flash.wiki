@@ -1,4 +1,4 @@
-If an error occurs during the program's flow, all actions will be paused on the command line, and entering keyboard input will be required before anything else happens.
+If an error occurs during the program's flow, all actions will be paused on the command line, and hitting the Enter key will be required (just to confirm having read it) before anything else happens.
 
 Here is a list of implemented error messages and what they mean.
 
