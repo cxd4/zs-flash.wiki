@@ -9,10 +9,10 @@
 
 |  request  |       noticeable effect      
 | --------- | -----------------------------
-| -U 0X0022 | Mirror Shield and Razor Sword
-| -U 0010   | Hylian Shield and no sword
-| -U        | Just show current setting.
-| -U 0x3    | no shield with Gilded Sword
+| -E 0X0022 | Mirror Shield and Razor Sword
+| -E 0010   | Hylian Shield and no sword
+| -E        | Just show current setting.
+| -E 0x3    | no shield with Gilded Sword
 
 ## Notes
 
