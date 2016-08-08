@@ -84,7 +84,7 @@ Besides the obvious incompatibility of most of these object ID numbers with that
 | ... (duplicate reserved quest items)     |  ... |    N/A |
 | Letter to Kafei                          |   44 |     2F |
 | Pendant of Memories                      |   45 |     30 |
-| ... (duplicate reserved quest items)     |  ... |:   N/A |
+| ... (duplicate reserved quest items)     |  ... |    N/A |
 | 月の石 (map, possibly the last duplicate) |   4D |     31 |
 | Deku Mask                                |   4E |     32 |
 | Goron Mask                               |   4F |     33 |
