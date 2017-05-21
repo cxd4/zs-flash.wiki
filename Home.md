@@ -1,10 +1,10 @@
 This game save data editor for _The Legend of Zelda:  Majora's Mask_ has always been a command-line application, ever since its first prototype back in March 2012.
 
-##Example
+## Example
 
 A [YouTube video](https://www.youtube.com/watch?v=j2cYvVG7x1U) has been contributed to demonstrate typing out a full command to change Link's Mirror Shield back into the standard Hero's Shield.  (In the video, the [error message](https://github.com/cxd4/zs-flash/wiki/List-of-Error-Messages) "File system flash read failed." is disregarded because it was caused just by Project64 writing minimalist flash save files, unless the full 128 KiB was written by ROM.  The save editor automatically bumps the file size to the correct length on first run, hence the warning.)
 
-##Multiple-Request Example
+## Multiple-Request Example
 
 Stopping time to a frozen state, _without using cheat codes_ (yes, just by editing the flash RAM) and renaming Link's file name, can be done with this single command for Microsoft Windows:
 ```batch
