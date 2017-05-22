@@ -24,9 +24,8 @@ After the game's publication by Nintendo of Japan, the introduction of saving wi
 
 Despite the fact that the game erases most data when saving with the Song of Time, almost all of the below file contents can be set for game files not saved using an owl statue.  (Notable exceptions are the [[day number|totalday]] and [[exact time of day|zelda_time]].)  Anything else like [[inventory counts|item_count]] and the [[Pictograph Box picture frame buffer|Pictograph_Box]] can freely be stored by this utility independent of owl statues.
 
-<a name="format-table">
+<a name="format-table"></a>
 ### Data Structure in each 16384-Byte Section ###
-</a>
 
 | from |  to  |  bits  |   game state reference   | flag |      Significance
 | ---- | ---- | ------:| ------------------------ | ---- | ----------------------
