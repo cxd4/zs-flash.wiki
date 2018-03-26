@@ -17,6 +17,7 @@
 | -U 00002000   | Giant's Wallet (500 rupees)
 | -U 0x0012201B | found in multiple completed save files
 | -U 0x120009   | found in debug "LINK" save file in ROM
+| -U 0x00120000 | set by ROM upon early discover of Deku Nuts
 
 ## Notes
 
