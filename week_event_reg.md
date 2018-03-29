@@ -45,7 +45,7 @@ When entering some areas of Termina for the very first time ever, the game shows
 |  15 | 1 | 7 | Ikana Canyon       |
 |  16 | 2 | 0 | unused?
 |  17 | 2 | 1 | Stone Tower        |
-|  18 | 2 | 2 | unknown
+|  18 | 2 | 2 | alt. Stone Tower   |
 |  19 | 2 | 3 | East Clock Town    |
 |  20 | 2 | 4 | West Clock Town    |
 |  21 | 2 | 5 | North Clock Town   |
