@@ -44,7 +44,7 @@ When entering some areas of Termina for the very first time ever, the game shows
 |  14 | 1 | 6 | unknown
 |  15 | 1 | 7 | Ikana Canyon       |
 |  16 | 2 | 0 | unused?
-|  17 | 2 | 1 | unknown
+|  17 | 2 | 1 | Stone Tower        |
 |  18 | 2 | 2 | unknown
 |  19 | 2 | 3 | East Clock Town    |
 |  20 | 2 | 4 | West Clock Town    |
@@ -77,8 +77,8 @@ Simple record of the maps purchased from Tingle.  Note that these bits do not ne
 
 ### `0xF3A` to `0xF40`:  Bombers' Notebook
 
-| bit | B | b |        Character        |   Type   |       Location       |        Event Name        |
-| ---:| -:| -:| ----------------------- | -------- | -------------------- | ------------------------ |
+| bit | B | b |        Character        |   Type   |       Location       |          Event Name          |
+| ---:| -:| -:| ----------------------- | -------- | -------------------- | ---------------------------- |
 | 528 | 0 | 0 | Anju                    | met      |
 | 529 | 0 | 1 | Kafei                   | met      |
 | 530 | 0 | 2 | Man from Curiosity Shop | met      |
@@ -99,42 +99,42 @@ Simple record of the maps purchased from Tingle.  Note that these bits do not ne
 | 545 | 2 | 1 | Shiro                   | met      |
 | 546 | 2 | 2 | Guru-Guru               | met      |
 | 547 | 2 | 3 | Bombers Secret Society  | met      |
-| 548 | 2 | 4 | Anju                    | generic  | Inn Lobby            | Received Room Key        |
-| 549 | 2 | 5 | Anju                    | generic  | Inn Lobby            | Secret Night Meeting     |
-| 550 | 2 | 6 | Anju                    | generic  | Inn Kitchen          | Promised to meet Kafei   |
-| 551 | 2 | 7 | Anju                    | generic  | Inn Kitchen          | Received Letter to Kafei |
-| 552 | 3 | 0 | Postman                 | generic  | Postbox              | Deposit Letter to Kafei  |
-| 553 | 3 | 1 | Kafei                   | generic  | Backroom             | Pendant of Memories      |
-| 554 | 3 | 2 | Anju                    | generic  | Inn                  | Delivered Pendant        |
-| 555 | 3 | 3 | Kafei                   | generic  | Ikana                | Escaped from Sakon's Hideout
-| 556 | 3 | 4 | Romani                  | generic  | Romani Ranch         | Became ranch hand        |
-| 557 | 3 | 5 | Romani                  | generic  | Romani Ranch         | Saved cows from "them"   |
-| 558 | 3 | 6 | Romani                  | got gift | Romani Ranch         | Milk Bottle              |
-| 559 | 3 | 7 | Cremia                  | generic  | Romani Ranch         | Protected milk delivery  |
-| 560 | 4 | 0 | Cremia                  | got mask | Romani Ranch         | Romani's Mask            |
-| 561 | 4 | 1 | Man from Curiosity Shop | got mask | Backroom             | Keaton Mask              |
-| 562 | 4 | 2 | Man from Curiosity Shop | generic  | Backroom             | Letter to Mama           |
-| 563 | 4 | 3 | Madame Aroma            | got gift | Milk Bar             | Chateau Romani           |
-| 564 | 4 | 4 | Bombers Secret Society  | got gift | North of Town        | Bombers' Notebook        |
-| 565 | 4 | 5 | Bombers Secret Society  | generic  | North of Town        | Secret code:  XXXXX      |
-| 566 | 4 | 6 | Mr. Dotour              | got gift | Mayor's Residence    | Dotour's Thanks          |
-| 567 | 4 | 7 | Rosa Sisters            | got gift | West of Town         | Rosa sisters' thanks     |
-| 568 | 5 | 0 | ???                     | got gift | Inn Restroom         | Thanks for the paper     |
-| 569 | 5 | 1 | Anju's Grandmother      | got gift | Inn Study            | Reading Prize 1          |
-| 570 | 5 | 2 | Anju's Grandmother      | got gift | Inn Study            | Reading Prize 2          |
-| 571 | 5 | 3 | Postman                 | got gift | Post Office          | Training Award           |
-| 572 | 5 | 4 | Madame Aroma            | got mask | Mayor's Drawing Room | Kafei's Mask             |
-| 573 | 5 | 5 | Man from Curiosity Shop | got mask | Curiosity Shop       | All-Night Mask           |
-| 574 | 5 | 6 | Grog                    | got mask | Cucco Shack          | Bunny Hood               |
-| 575 | 5 | 7 | Gorman Brothers         | got mask | Gorman Track         | Garo's Mask              |
-| 576 | 6 | 0 | Gorman                  | got mask | Milk Bar             | Circus Leader's Mask     |
-| 577 | 6 | 1 | Postman                 | got mask | Town:  Near Milk Bar | Postman's Hat            |
+| 548 | 2 | 4 | Anju                    | generic  | Inn Lobby            | Received Room Key            |
+| 549 | 2 | 5 | Anju                    | generic  | Inn Lobby            | Secret Night Meeting         |
+| 550 | 2 | 6 | Anju                    | generic  | Inn Kitchen          | Promised to meet Kafei       |
+| 551 | 2 | 7 | Anju                    | generic  | Inn Kitchen          | Received Letter to Kafei     |
+| 552 | 3 | 0 | Postman                 | generic  | Postbox              | Deposit Letter to Kafei      |
+| 553 | 3 | 1 | Kafei                   | generic  | Backroom             | Pendant of Memories          |
+| 554 | 3 | 2 | Anju                    | generic  | Inn                  | Delivered Pendant            |
+| 555 | 3 | 3 | Kafei                   | generic  | Ikana                | Escaped from Sakon's Hideout |
+| 556 | 3 | 4 | Romani                  | generic  | Romani Ranch         | Became ranch hand            |
+| 557 | 3 | 5 | Romani                  | generic  | Romani Ranch         | Saved cows from "them"       |
+| 558 | 3 | 6 | Romani                  | got gift | Romani Ranch         | Milk Bottle                  |
+| 559 | 3 | 7 | Cremia                  | generic  | Romani Ranch         | Protected milk delivery      |
+| 560 | 4 | 0 | Cremia                  | got mask | Romani Ranch         | Romani's Mask                |
+| 561 | 4 | 1 | Man from Curiosity Shop | got mask | Backroom             | Keaton Mask                  |
+| 562 | 4 | 2 | Man from Curiosity Shop | generic  | Backroom             | Letter to Mama               |
+| 563 | 4 | 3 | Madame Aroma            | got gift | Milk Bar             | Chateau Romani               |
+| 564 | 4 | 4 | Bombers Secret Society  | got gift | North of Town        | Bombers' Notebook            |
+| 565 | 4 | 5 | Bombers Secret Society  | generic  | North of Town        | Secret code:  XXXXX          |
+| 566 | 4 | 6 | Mr. Dotour              | got gift | Mayor's Residence    | Dotour's Thanks              |
+| 567 | 4 | 7 | Rosa Sisters            | got gift | West of Town         | Rosa sisters' thanks         |
+| 568 | 5 | 0 | ???                     | got gift | Inn Restroom         | Thanks for the paper         |
+| 569 | 5 | 1 | Anju's Grandmother      | got gift | Inn Study            | Reading Prize 1              |
+| 570 | 5 | 2 | Anju's Grandmother      | got gift | Inn Study            | Reading Prize 2              |
+| 571 | 5 | 3 | Postman                 | got gift | Post Office          | Training Award               |
+| 572 | 5 | 4 | Madame Aroma            | got mask | Mayor's Drawing Room | Kafei's Mask                 |
+| 573 | 5 | 5 | Man from Curiosity Shop | got mask | Curiosity Shop       | All-Night Mask               |
+| 574 | 5 | 6 | Grog                    | got mask | Cucco Shack          | Bunny Hood                   |
+| 575 | 5 | 7 | Gorman Brothers         | got mask | Gorman Track         | Garo's Mask                  |
+| 576 | 6 | 0 | Gorman                  | got mask | Milk Bar             | Circus Leader's Mask         |
+| 577 | 6 | 1 | Postman                 | got mask | Town:  Near Milk Bar | Postman's Hat                |
 | 578 | 6 | 2 | both Kafei and Anju     | got mask | Inn's Employee Room  | Couple's Mask
-| 579 | 6 | 3 | Old Lady from Bomb Shop | got mask | North of Town        | Blast Mask               |
-| 580 | 6 | 4 | Kamaro                  | got mask | Termina Field        | Kamaro's Mask            |
-| 581 | 6 | 5 | Shiro                   | got mask | Road to Ikana        | Stone Mask               |
-| 582 | 6 | 6 | Guru-Guru               | got mask | Town Laundry Pool    | Bremen Mask              |
-| 583 | 6 | 7 | unused                  |          |                      |                          |
+| 579 | 6 | 3 | Old Lady from Bomb Shop | got mask | North of Town        | Blast Mask                   |
+| 580 | 6 | 4 | Kamaro                  | got mask | Termina Field        | Kamaro's Mask                |
+| 581 | 6 | 5 | Shiro                   | got mask | Road to Ikana        | Stone Mask                   |
+| 582 | 6 | 6 | Guru-Guru               | got mask | Town Laundry Pool    | Bremen Mask                  |
+| 583 | 6 | 7 | unused                  |          |                      |                              |
 
 ## Relevant Bits
 &(file[0x0EF8:0x0F5B])[100][1]7..0
