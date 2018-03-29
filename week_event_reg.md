@@ -42,7 +42,7 @@ When entering some areas of Termina for the very first time ever, the game shows
 |  12 | 1 | 4 | Zora Hall?         |
 |  13 | 1 | 5 | Pirates' Fortress? |
 |  14 | 1 | 6 | unknown
-|  15 | 1 | 7 | unknown
+|  15 | 1 | 7 | Ikana Canyon       |
 |  16 | 2 | 0 | unused?
 |  17 | 2 | 1 | unknown
 |  18 | 2 | 2 | unknown
