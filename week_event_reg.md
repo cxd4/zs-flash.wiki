@@ -52,7 +52,7 @@ When entering some areas of Termina for the very first time ever, the game shows
 |  22 | 2 | 6 | Woodfall Temple    |
 |  23 | 2 | 7 | Snowhead Temple    |
 |  24 | 3 | 0 | unused?            |
-|  25 | 3 | 1 | unknown
+|  25 | 3 | 1 | Stone Tower Temple |
 |  26 | 3 | 2 | unknown
 |  27 | 3 | 3 | unused             |
 |  28 | 3 | 4 | unused             |
