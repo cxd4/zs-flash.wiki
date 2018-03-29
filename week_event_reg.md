@@ -13,7 +13,7 @@ Because there is no physical register on MIPS hardware that can store or operate
 Bits _A_ through _P_ stored little-endian inside a physical register:
 ```..., {PONM LKJI}, {HGFE DCBA}```
 
-Bits _a_ through _p_ stored little-endian on a byte-wise boundary, resulting from the byte-wise storage of an 800-bit virtual register:
+Bits _A_ through _P_ stored little-endian on a byte-wise boundary, resulting from the byte-wise storage of an 800-bit virtual register:
 ```{HGFE DCBA}, {PONM LKJI}, ...```
 
 In each of the below tables,
@@ -120,8 +120,8 @@ Simple record of the maps purchased from Tingle.  Note that these bits do not ne
 | 566 | 4 | 6 | unknown
 | 567 | 4 | 7 | Rosa Sisters            | got gift | West of Town         | Rosa sisters' thanks     |
 | 568 | 5 | 0 | ???                     | got gift | Inn Restroom         | Thanks for the paper     |
-| 569 | 5 | 1 | unknown
-| 570 | 5 | 2 | unknown
+| 569 | 5 | 1 | Anju's Grandmother      | got gift | Inn Study            | Carnival of Time story   |
+| 570 | 5 | 2 | Anju's Grandmother      | got gift | Inn Study            | Four Giants story        |
 | 571 | 5 | 3 | Postman                 | got gift | Post Office          | Training Award           |
 | 572 | 5 | 4 | Madame Aroma            | got mask | Mayor's Drawing Room | Kafei's Mask             |
 | 573 | 5 | 5 | Man from Curiosity Shop | got mask | Curiosity Shop       | All-Night Mask           |
