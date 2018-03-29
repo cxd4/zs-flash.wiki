@@ -124,7 +124,7 @@ Simple record of the maps purchased from Tingle.  Note that these bits do not ne
 | 570 | 5 | 2 | unknown
 | 571 | 5 | 3 | Postman                 | got gift | Post Office          | Training Award           |
 | 572 | 5 | 4 | Madame Aroma            | got mask | Mayor's Drawing Room | Kafei's Mask             |
-| 573 | 5 | 5 | unknown
+| 573 | 5 | 5 | Man from Curiosity Shop | got mask | Curiosity Shop       | All-Night Mask           |
 | 574 | 5 | 6 | Grog                    | got mask | Cucco Shack          | Bunny Hood               |
 | 575 | 5 | 7 | Gorman Brothers         | got mask | Gorman Track         | Garo's Mask              |
 | 576 | 6 | 0 | Gorman                  | got mask | Milk Bar             | Circus Leader's Mask     |
