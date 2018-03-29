@@ -106,7 +106,7 @@ Simple record of the maps purchased from Tingle.  Note that these bits do not ne
 | 552 | 3 | 0 | Postman                 | generic  | Postbox              | Deposit Letter to Kafei  |
 | 553 | 3 | 1 | Kafei                   | generic  | Backroom             | Pendant of Memories      |
 | 554 | 3 | 2 | Anju                    | generic  | Inn                  | Delivered Pendant        |
-| 555 | 3 | 3 | unknown
+| 555 | 3 | 3 | Kafei                   | generic  | Ikana                | Escaped from Sakon's Hideout
 | 556 | 3 | 4 | Romani                  | generic  | Romani Ranch         | Became ranch hand        |
 | 557 | 3 | 5 | Romani                  | generic  | Romani Ranch         | Saved cows from "them"   |
 | 558 | 3 | 6 | Romani                  | got gift | Romani Ranch         | Milk Bottle              |
@@ -117,11 +117,11 @@ Simple record of the maps purchased from Tingle.  Note that these bits do not ne
 | 563 | 4 | 3 | Madame Aroma            | got gift | Milk Bar             | Chateau Romani           |
 | 564 | 4 | 4 | Bombers Secret Society  | got gift | North of Town        | Bombers' Notebook        |
 | 565 | 4 | 5 | Bombers Secret Society  | generic  | North of Town        | Secret code:  XXXXX      |
-| 566 | 4 | 6 | unknown
+| 566 | 4 | 6 | Mr. Dotour              | got gift | Mayor's Residence    | Dotour's Thanks          |
 | 567 | 4 | 7 | Rosa Sisters            | got gift | West of Town         | Rosa sisters' thanks     |
 | 568 | 5 | 0 | ???                     | got gift | Inn Restroom         | Thanks for the paper     |
-| 569 | 5 | 1 | Anju's Grandmother      | got gift | Inn Study            | Carnival of Time story   |
-| 570 | 5 | 2 | Anju's Grandmother      | got gift | Inn Study            | Four Giants story        |
+| 569 | 5 | 1 | Anju's Grandmother      | got gift | Inn Study            | Reading Prize 1          |
+| 570 | 5 | 2 | Anju's Grandmother      | got gift | Inn Study            | Reading Prize 2          |
 | 571 | 5 | 3 | Postman                 | got gift | Post Office          | Training Award           |
 | 572 | 5 | 4 | Madame Aroma            | got mask | Mayor's Drawing Room | Kafei's Mask             |
 | 573 | 5 | 5 | Man from Curiosity Shop | got mask | Curiosity Shop       | All-Night Mask           |
@@ -129,7 +129,7 @@ Simple record of the maps purchased from Tingle.  Note that these bits do not ne
 | 575 | 5 | 7 | Gorman Brothers         | got mask | Gorman Track         | Garo's Mask              |
 | 576 | 6 | 0 | Gorman                  | got mask | Milk Bar             | Circus Leader's Mask     |
 | 577 | 6 | 1 | Postman                 | got mask | Town:  Near Milk Bar | Postman's Hat            |
-| 578 | 6 | 2 | unknown
+| 578 | 6 | 2 | both Kafei and Anju     | got mask | Inn's Employee Room  | Couple's Mask
 | 579 | 6 | 3 | Old Lady from Bomb Shop | got mask | North of Town        | Blast Mask               |
 | 580 | 6 | 4 | Kamaro                  | got mask | Termina Field        | Kamaro's Mask            |
 | 581 | 6 | 5 | Shiro                   | got mask | Road to Ikana        | Stone Mask               |
