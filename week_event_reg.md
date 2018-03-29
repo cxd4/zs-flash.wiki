@@ -25,40 +25,40 @@ In each of the below tables,
 
 When entering some areas of Termina for the very first time ever, the game shows a little camera scenery just that time while opening up with the name.
 
-| bit | B | b |     Scene Name     |
-| ---:| -:| -:| ------------------ |
+| bit | B | b |         Scene Name         |
+| ---:| -:| -:| -------------------------- |
 |   0 | 0 | 0 | unused?
-|   1 | 0 | 1 | Termina Field      |
-|   2 | 0 | 2 | Ikana Graveyard    |
-|   3 | 0 | 3 | Romani Ranch       |
-|   4 | 0 | 4 | Gorman Track       |
-|   5 | 0 | 5 | Mountain Village?  |
-|   6 | 0 | 6 | Goron Village?     |
-|   7 | 0 | 7 | Snowhead?          |
-|   8 | 1 | 0 | Southern Swamp     |
-|   9 | 1 | 1 | Woodfall           |
-|  10 | 1 | 2 | Deku Palace        |
-|  11 | 1 | 3 | Great Bay Coast    |
-|  12 | 1 | 4 | Zora Hall?         |
-|  13 | 1 | 5 | Pirates' Fortress? |
+|   1 | 0 | 1 | Termina Field              |
+|   2 | 0 | 2 | Ikana Graveyard            |
+|   3 | 0 | 3 | Romani Ranch               |
+|   4 | 0 | 4 | Gorman Track               |
+|   5 | 0 | 5 | Mountain Village?          |
+|   6 | 0 | 6 | Goron Village?             |
+|   7 | 0 | 7 | Snowhead?                  |
+|   8 | 1 | 0 | Southern Swamp             |
+|   9 | 1 | 1 | Woodfall                   |
+|  10 | 1 | 2 | Deku Palace                |
+|  11 | 1 | 3 | Great Bay Coast            |
+|  12 | 1 | 4 | Zora Hall?                 |
+|  13 | 1 | 5 | Pirates' Fortress?         |
 |  14 | 1 | 6 | unknown
-|  15 | 1 | 7 | Ikana Canyon       |
+|  15 | 1 | 7 | Ikana Canyon               |
 |  16 | 2 | 0 | unused?
-|  17 | 2 | 1 | Stone Tower        |
-|  18 | 2 | 2 | alt. Stone Tower   |
-|  19 | 2 | 3 | East Clock Town    |
-|  20 | 2 | 4 | West Clock Town    |
-|  21 | 2 | 5 | North Clock Town   |
-|  22 | 2 | 6 | Woodfall Temple    |
-|  23 | 2 | 7 | Snowhead Temple    |
-|  24 | 3 | 0 | unused?            |
-|  25 | 3 | 1 | Stone Tower Temple |
-|  26 | 3 | 2 | unknown
-|  27 | 3 | 3 | unused             |
-|  28 | 3 | 4 | unused             |
-|  29 | 3 | 5 | unused             |
-|  30 | 3 | 6 | unused             |
-|  31 | 3 | 7 | unused             |
+|  17 | 2 | 1 | Stone Tower                |
+|  18 | 2 | 2 | flipped Stone Tower        |
+|  19 | 2 | 3 | East Clock Town            |
+|  20 | 2 | 4 | West Clock Town            |
+|  21 | 2 | 5 | North Clock Town           |
+|  22 | 2 | 6 | Woodfall Temple            |
+|  23 | 2 | 7 | Snowhead Temple            |
+|  24 | 3 | 0 | unused?                    |
+|  25 | 3 | 1 | Stone Tower Temple         |
+|  26 | 3 | 2 | flipped Stone Tower Temple |
+|  27 | 3 | 3 | unused                     |
+|  28 | 3 | 4 | unused                     |
+|  29 | 3 | 5 | unused                     |
+|  30 | 3 | 6 | unused                     |
+|  31 | 3 | 7 | unused                     |
 
 ### `0xF1B`:  Purchased Maps
 
