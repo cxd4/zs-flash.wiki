@@ -11,9 +11,11 @@ There are so many (albeit minor) things controlled by this vector, because it is
 Because there is no physical register on MIPS hardware that can store or operate on 100-byte integers (fitting at least 800 bits in that same register), the bit-wise endian (which naturally is little) is consequentially inconsistent with the byte-wise endian because of the software emulation of an 800-bit field done by the game.
 
 Bits _A_ through _P_ stored little-endian inside a physical register:
+
 ```..., {PONM LKJI}, {HGFE DCBA}```
 
 Bits _A_ through _P_ stored little-endian on a byte-wise boundary, resulting from the byte-wise storage of an 800-bit virtual register:
+
 ```{HGFE DCBA}, {PONM LKJI}, ...```
 
 In each of the below tables,
