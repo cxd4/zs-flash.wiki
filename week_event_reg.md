@@ -41,8 +41,8 @@ When entering some areas of Termina for the very first time ever, the game shows
 |   9 | 1 | 1 | Woodfall                   |
 |  10 | 1 | 2 | Deku Palace                |
 |  11 | 1 | 3 | Great Bay Coast            |
-|  12 | 1 | 4 | Zora Hall?                 |
-|  13 | 1 | 5 | Pirates' Fortress?         |
+|  12 | 1 | 4 | Pirates' Fortress          |
+|  13 | 1 | 5 | Zora Hall                  |
 |  14 | 1 | 6 | Waterfall Rapids           |
 |  15 | 1 | 7 | Ikana Canyon               |
 |  16 | 2 | 0 | unused?
