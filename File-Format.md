@@ -50,8 +50,8 @@ Despite the fact that the game erases most data when saving with the Song of Tim
 | 002C | 0033 |  63..0 |[[player_name]]           | -N   | Link's name
 | 0034 | 0035 |  15..0 |[[max_life]]              | -L   | current life energy
 | 0036 | 0037 |  15..0 |[[now_life]]              | -L   | life energy limit
-| 0038 | 0038 |   7..0 |[[magic_max]]             | -M   | current magic power
-| 0039 | 0039 |   7..0 |[[magic_now]]             | -M   | magic power limit
+| 0038 | 0038 |   7..0 |[[magic_max]]             | -M   | magic power limit
+| 0039 | 0039 |   7..0 |[[magic_now]]             | -M   | current magic power
 | 003A | 003B |  15..0 |[[lupy_count]]            | -r   | Link's rupees
 | 003C | 003D |  15..0 |[[long_sword_hp]]         | -R   | Razor Sword hits left
 | 003E | 003F |  15..0 |[[navi_timer]]
