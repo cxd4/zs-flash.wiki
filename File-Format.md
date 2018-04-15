@@ -37,7 +37,7 @@ Despite the fact that the game erases most data when saving with the Song of Tim
 | 0008 | 000B |  31..0 |[[day_time]]
 | 000C | 000D |  15..0 |[[zelda_time]]            | -z   | current time of day
 | 000E | 000F |  15..0 |[[owl_area]]              | --   | owl statue location
-| 0010 | 0013 |  31..0 |[[asahiru_fg]]
+| 0010 | 0013 |  31..0 |[[asahiru_fg]]            |      | saved at night time?
 | 0014 | 0017 |  31..0 |[[change_zelda_time]]     | -Z   | vector speed of time
 | 0018 | 001B |  31..0 |[[totalday]]              | -D   | day number
 | 001C | 001F |  31..0 |[[eventday]]
@@ -77,15 +77,15 @@ Despite the fact that the game erases most data when saving with the Song of Tim
 | 00C0 | 00C9 |        |[[key_compass_map]]       | -d   | dungeon equipment
 | 00CA | 00D3 |        |[[key_register]]          | -k   | dungeon small keys
 | 00D4 | 00DD |        |[[orange_fairy]]          | -f   | dungeon stray fairies
-| 00DE | 00F5 |        |[[degnuts_memory_name]]
-| 00F6 | 0EF7 |        | apparently unnamed
-| 0EF8 | 0F5B |        |[[week_event_reg]]
-| 0F5C | 0F5F |  31..0 |[[area_arrival]]
-| 0F60 | 0F63 |  31..0 |[[cloud_clear]]
-| 0F64 | 0FEB
+| 00DE | 00F5 |        |[[degnuts_memory_name]]   |      | Deku Playground crap
+| 00F6 | 0EF7 |        | miscellaneous flags
+| 0EF8 | 0F5B |        |[[week_event_reg]]        | -W   | schedule event flags
+| 0F5C | 0F5F |  31..0 |[[area_arrival]]          |      | Termina map points
+| 0F60 | 0F63 |  31..0 |[[cloud_clear]]           |      | (clouds blocking map)
+| 0F64 | 0FEB |        | apparently unnamed       |      | Scarecrow's Song
 | 0FEC | 0FF4 |        |[[numbers_table]]         | -l   | lottery ticket wins
-| 0FF5 | 0FFA |  47..0 |[[kinsta_color_table]]
-| 0FFB | 0FFF |  39..0 |[[bombers_aikotoba_table]]
+| 0FF5 | 0FFA |  47..0 |[[kinsta_color_table]]    |      | spider house HP seq.
+| 0FFB | 0FFF |  39..0 |[[bombers_aikotoba_table]]|      | Bombers' password
 | 1000 | 1001 |  15..0 |[[spot_no]]
 | 1002 | 1003 |  15..0 |[[horse_x]]
 | 1004 | 1005 |  15..0 |[[horse_y]]
