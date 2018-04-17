@@ -3,16 +3,16 @@
 
 ## Syntax
 * `zs $filepath -I (char[])` -- Prints the current inventory table for the "Masks" sub-screen, if the case-insensitive string starts with the letter `'M'`, or for the "Items" sub-screen otherwise.
-* `zs $filepath -I (char[]) (unsigned int) (unsigned int) (uint8_t)` -- Interprets the final extra string parameter as an unsigned hexadecimal integer and stores the result to the relevant bits (as dictated by the two preceding `unsigned int` coordinate parameters), if said integer falls within the range of values representable by a zero-extended byte in MIPS (0x00 <= x <= 0xFF).
+* `zs $filepath -I (char[]) (unsigned int) (unsigned int) (uint8_t)` -- Interprets the final extra string parameter as an unsigned hexadecimal integer and stores the result to the relevant bits (as dictated by the two preceding `unsigned int` coordinate parameters, which correspondingly refer to entry row and column in sub-screen), if said integer falls within the range of values representable by a zero-extended byte in MIPS (0x00 <= x <= 0xFF).
 
 ## Example Inputs
 
 |      command      |                    effect                    |
 | ----------------- | -------------------------------------------- |
 | -I items 0 0 0x00 | installs the Ocarina of Time to the top-left |
-| -I Items 2 1 0x08 | installs Deku Nuts to (x, y) = (2, 1)        |
-| -I blah 1 1 0X07  | installs Bombchu to (x, y) = (1, 1)          |
-| -I m(asks) 5 0 32 | installs the Deku Mask to top-right of Masks |
+| -I Items 1 2 0x08 | installs Deku Nuts to (row, col) = (1, 2)    |
+| -I blah 1 1 0X07  | installs Bombchu to (row, col) = (1, 1)      |
+| -I m(asks) 0 5 32 | installs the Deku Mask to top-right of Masks |
 
 ## Notes
 
