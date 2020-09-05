@@ -7,9 +7,9 @@
 
 ## Example Inputs
 ```
-zs $filepath -f 0 15 # 15 stray fairies from Woodfall Temple
-zs $filepath -f 1 15 # 15 stray fairies from Snowhead Temple
-zs $filepath -f 2 15 # 15 stray fairies from Great Bay Temple
+zs $filepath -f 0 14 # 15 stray fairies from Woodfall Temple
+zs $filepath -f 1 14 # 15 stray fairies from Snowhead Temple
+zs $filepath -f 2 14 # 15 stray fairies from Great Bay Temple
 zs $filepath -f 3  0 # no stray fairies from Stone Tower Temple
 ```
 
