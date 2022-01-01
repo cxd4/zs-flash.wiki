@@ -19,10 +19,10 @@ I have yet to implement this into the save editor, because I have yet to see it 
 | 8000 | Ikana Graveyard           |`Z2_BOTI` ([ぼち](https://jisho.org/word/%E5%A2%93%E5%9C%B0))| 1-2:イカーナの[はかば](https://jisho.org/word/%E5%A2%93%E5%A0%B4)
 | 6400 | Romani Ranch              |`Z2_F01              `| 2:ロマニーぼくじょう
 | 3E00 | Milk Road                 |`Z2_ROMANYMAE        `| 3:ミルクロード
-| 0610 | Ranch House               | _(subset of `0600`)_ | 4:おもや `("OMOYA")`
+| 0610 | Ranch House               | _(subset of `0600`)_ | 4:[おもや](https://jisho.org/word/%E6%AF%8D%E5%B1%8B) `("OMOYA")`
 | 0600 | Romani Barn               |`Z2_OMOYA` (old name) | 5:うしごや
 | 7E00 | Cucco Shack               |`Z2_F01C             `| 6:コッコごや
-| 7C00 | Doggy Racetrack           |`Z2_F01_B            `| 7:ドッグレースじょう
+| 7C00 | Doggy Racetrack           |`Z2_F01_B            `| 7:ドッグレース[じょう](https://jisho.org/word/%E5%A0%B4-1)
 | CE00 | Gorman Racetrack          |`Z2_KOEPONARACE      `| 8:ゴーマン　トラック
 | 9A00 | Mountain Village          |`Z2_10YUKIYAMANOMURA `| 10:やまざと　ーふゆー
 | AE00 | Mountain Village (spring) |`Z2_10YUKIYAMANOMURA2`| 10-0:やまざと　ーはるー
@@ -42,7 +42,7 @@ I have yet to implement this into the save editor, because I have yet to see it 
 | 8400 | Southern Swamp            |[`Z2_20SICHITAI`](https://jisho.org/word/%E6%B9%BF%E5%9C%B0%E5%B8%AF)| 20:[ぬまち](https://jisho.org/word/%E6%B2%BC%E5%9C%B0)
 | 0C00 | +--cleared (def. scene)   |`Z2_20SICHITAI2      `| 20-0:ぬまち　[そのご](https://jisho.org/word/%E3%81%9D%E3%81%AE%E5%BE%8C)
 | A800 | Tourist Information       |`Z2_MAP_SHOP         `| 20-1:ぬま　の　かんこうあんない
-| 0400 | Magic Hags' Potion Shop   |`Z2_WITCH_SHOP       `| 20-2:まほうおばば　のくすりや
+| 0400 | Magic Hags' Potion Shop   |`Z2_WITCH_SHOP       `| 20-2:まほうおばば　の[くすりや](https://jisho.org/word/%E8%96%AC%E5%B1%8B)
 | 8600 | Woodfall                  |`Z2_21MITURINMAE     `| 21:ウッドマウンテン
 | 3010 | +--Deku Princess' Prison  |                      | 21-0:デクひめ　の　ろうや
 | 5000 | Deku Palace               |`Z2_22DEKUCITY       `| 22:デクナッツ　の　しろ
@@ -92,13 +92,13 @@ I have yet to implement this into the save editor, because I have yet to see it 
 | 3A00 | Town Shooting Gallery     |`Z2_SYATEKI_MIZU     `| 50-0:まち　の　しゃてきじょう
 | 0800 | Honey & Darling's Shop    |`Z2_BOWLING          `| 50-1:ハニー　アンド　ダーリン　の　みせ
 | 2800 | Treasure Chest Shop       |`Z2_TAKARAYA         `| 50-2:[たからばこ](https://jisho.org/word/%E5%AE%9D%E7%AE%B1)や
-| BC00 | Stock Pot Inn             |`Z2_YADOYA` (宿屋)     | 50-3:なべかま　てい
+| BC00 | Stock Pot Inn             |`Z2_YADOYA` (宿屋)     | 50-3:なべかま　[てい](https://jisho.org/word/%E4%BA%AD)
 | 0000 | The Mayor's Residence     |`Z2_SONCHONOIE` ([村長](https://jisho.org/word/%E6%9D%91%E9%95%B7))| 50-4:[ちょうちょう](https://jisho.org/word/%E7%94%BA%E9%95%B7)　の　いえ
 | 2400 | Milk Bar                  |`Z2_MILK_BAR         `| 50-5:ミルクバー
 | D400 | West Clock Town           |`Z2_ICHIBA` (市場)     | 51:クロックタウン　ー[にし](https://jisho.org/search/%E8%A5%BF%20%23kanji)ー
-| CA00 | Bomb Shop                 |`Z2_BOMYA            `| 51-0:ばくだん　や
+| CA00 | Bomb Shop                 |`Z2_BOMYA            `| 51-0:[ばくだん](https://jisho.org/word/%E7%88%86%E5%BC%BE)　や
 | 0E00 | Curiosity Shop            |`Z2_AYASHIISHOP` (怪しい) | 51-1:マニや
-| 6200 | Trading Post              |`Z2_8ITEMSHOP        `| 51-2:ざっか　や
+| 6200 | Trading Post              |`Z2_8ITEMSHOP        `| 51-2:[ざっか　や](https://jisho.org/word/%E9%9B%91%E8%B2%A8%E5%B1%8B)
 | A200 | Swordsman's School        |`Z2_DOUJOU           `| 51-3:[けんどうじょう](https://jisho.org/word/%E5%89%A3%E9%81%93%E5%A0%B4)
 | 5600 | Post Office               |`Z2_POSTHOUSE        `| 51-4:ぽすとはうす
 | 6C00 | Lottery Shop              |`Z2_TAKARAKUJI       `| 51-5:たからくじや
