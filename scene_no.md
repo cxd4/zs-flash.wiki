@@ -18,10 +18,10 @@ I have yet to implement this into the save editor, because I have yet to see it 
 | 54A0 | +--observatory_telescope  |                      | 1-1:てんもんかんそくじょ　で　ぼうえんきょう
 | 8000 | Ikana Graveyard           |`Z2_BOTI` ([ぼち](https://jisho.org/word/%E5%A2%93%E5%9C%B0))| 1-2:イカーナの[はかば](https://jisho.org/word/%E5%A2%93%E5%A0%B4)
 | 6400 | Romani Ranch              |`Z2_F01              `| 2:ロマニーぼくじょう
-| 3E00 | Milk Road                 |`Z2_ROMANYMAE` (-の前) | 3:ミルクロード
+| 3E00 | Milk Road                 |`Z2_ROMANYMAE        `| 3:ミルクロード
 | 0610 | Ranch House               | _(subset of `0600`)_ | 4:おもや `("OMOYA")`
 | 0600 | Romani Barn               |`Z2_OMOYA` (old name) | 5:うしごや
-| 7E00 | Cucco Shack               |`Z2_F0hubuki1C             `| 6:コッコごや
+| 7E00 | Cucco Shack               |`Z2_F01C             `| 6:コッコごや
 | 7C00 | Doggy Racetrack           |`Z2_F01_B            `| 7:ドッグレースじょう
 | CE00 | Gorman Racetrack          |`Z2_KOEPONARACE      `| 8:ゴーマン　トラック
 | 9A00 | Mountain Village          |`Z2_10YUKIYAMANOMURA `| 10:やまざと　ーふゆー
@@ -39,7 +39,7 @@ I have yet to implement this into the save editor, because I have yet to see it 
 | 9600 | Goron Graveyard           |`Z2_GORON_HAKA       `| 16:ゴロン　の　はか
 | B400 | To Goron Village          |`Z2_17SETUGEN        `| 17:せつげん　バトル　ーふゆー
 | B600 | To Goron Village (spring) |`Z2_17SETUGEN2       `| 17-0:せつげん　バトル　ーはるー
-| 8400 | Southern Swamp            |`Z2_20SICHITAI` ([しっちたい](https://jisho.org/word/%E6%B9%BF%E5%9C%B0%E5%B8%AF))| 20:[ぬまち](https://jisho.org/word/%E6%B2%BC%E5%9C%B0)
+| 8400 | Southern Swamp            |[`Z2_20SICHITAI`](https://jisho.org/word/%E6%B9%BF%E5%9C%B0%E5%B8%AF)| 20:[ぬまち](https://jisho.org/word/%E6%B2%BC%E5%9C%B0)
 | 0C00 | +--cleared (def. scene)   |`Z2_20SICHITAI2      `| 20-0:ぬまち　[そのご](https://jisho.org/word/%E3%81%9D%E3%81%AE%E5%BE%8C)
 | A800 | Tourist Information       |`Z2_MAP_SHOP         `| 20-1:ぬま　の　かんこうあんない
 | 0400 | Magic Hags' Potion Shop   |`Z2_WITCH_SHOP       `| 20-2:まほうおばば　のくすりや
@@ -54,7 +54,7 @@ I have yet to implement this into the save editor, because I have yet to see it 
 | 7A00 | Road to Southern Swamp    |`Z2_24KEMONOMITI     `| 24:[けもののみち](https://jisho.org/word/%E7%8D%A3%E9%81%93)
 | 4200 | Swamp Shooting Gallery    |`Z2_SYATEKI_MORI     `| 24-0:もり　の　しゃてきじょう
 | 7600 | Deku King's Chamber       |`Z2_DEKU_KING        `| 25:デクおう　の　ま
-| C200 | Woods of Mystery          |`Z2_26SARUNOMORI` (猿の森)| 26:ふしぎ　の　もり
+| C200 | Woods of Mystery          |`Z2_26SARUNOMORI     `| 26:ふしぎ　の　もり
 | 6800 | Great Bay Coast           |[`Z2_30GYOSON`](https://jisho.org/word/%E6%BC%81%E6%9D%91)| 30:グレートベイ　の　かいがん
 | 5800 | Marine Research Lab       |`Z2_LABO             `| 30-0:かいよう　けんきゅうじょ
 | 7200 | Fisherman's Hut           |`Z2_FISHERMAN        `| 30-1:りょうし　の　いえ
@@ -76,7 +76,7 @@ I have yet to implement this into the save editor, because I have yet to see it 
 | 6000 | Zora Hall                 |`Z2_33ZORACITY       `| 33:ゾーラ　の　ほこら
 | 9250 | Zora Shop                 |                      | 33-0:ゾーラ　の　みせ
 | 9200 | Tijo's and Mikau's Room   |`Z2_BANDROOM         `| 33-1:ゾーラ　の　ひかえしつ
-| BE00 | Through the Dragon Cloud  |`Z2_KONPEKI_ENT` (紺碧)| 34:グレートベイ
+| BE00 | To the Dragon Cloud       |`Z2_KONPEKI_ENT` (紺碧)| 34:グレートベイ
 | 8E00 | Waterfall Rapids          |`Z2_35TAKI           `| 35:たきうえ　の　けいりゅう
 | AA00 | Stone Tower               |`Z2_F40              `| 40:ロックビル　の　たてあな
 | AC00 | Stone Tower (inversion)   |`Z2_F41              `| 40-0:[てんち](https://jisho.org/word/%E5%A4%A9%E5%9C%B0)　ぎゃくてん
